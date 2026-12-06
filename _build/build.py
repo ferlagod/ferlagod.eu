@@ -38,7 +38,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 BUILD = ROOT / "_build"
-SITE = "https://www.ferlagod.eu"
+SITE = "https://ferlagod.eu"
 
 # URL antigua -> página actual (redirecciones para no romper enlaces)
 ALIASES = {

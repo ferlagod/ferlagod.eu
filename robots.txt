@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.ferlagod.eu/sitemap.xml
+Sitemap: https://ferlagod.eu/sitemap.xml
