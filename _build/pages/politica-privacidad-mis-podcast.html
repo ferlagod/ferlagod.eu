@@ -1,0 +1,63 @@
+title: Política de privacidad de Mis Podcast
+description: Política de privacidad de Mis Podcast: sin analíticas, sin rastreadores y sin cuentas. Tus datos se guardan en tu dispositivo y, si quieres, en tu propio Nextcloud.
+accent: mispodcast
+nav: mis-apps
+---
+<section class="section">
+  <div class="container prose">
+    <nav class="breadcrumb" aria-label="Ruta"><a href="mis-podcast">Mis Podcast</a><span aria-hidden="true">›</span>Política de privacidad</nav>
+    <h1>Política de privacidad de Mis Podcast</h1>
+    <p class="updated">🗓️ Última actualización: 21 de octubre de 2026</p>
+
+    <p>En <strong>Mis Podcast</strong> (en adelante, «la aplicación»), respetamos profundamente tu privacidad y nos comprometemos a proteger tus datos personales. Esta aplicación ha sido diseñada bajo los principios de <strong>soberanía digital, código abierto y minimización de datos</strong>.</p>
+    <div class="callout callout--info"><p>A diferencia de otras aplicaciones, <strong>Mis Podcast no recopila, almacena ni comparte ningún tipo de información personal, identificadores de publicidad ni datos de uso con servidores de terceros o empresas tecnológicas</strong>.</p></div>
+
+    <h2>1. Información que NO recopilamos</h2>
+    <ul>
+      <li><strong>Sin analíticas ni rastreadores:</strong> la aplicación no incluye SDKs de seguimiento, telemetría, métricas de uso ni herramientas de diagnóstico comercial (como Google Analytics, Firebase o similares).</li>
+      <li><strong>Sin Inteligencia Artificial externa:</strong> la aplicación no envía tus gustos, historiales de escucha ni consultas a servidores o modelos de IA de terceros. Las recomendaciones se obtienen de manera directa y anónima mediante catálogos públicos y gratuitos (como la API de Apple Podcasts).</li>
+      <li><strong>Sin registro de cuentas propietarias:</strong> la aplicación no requiere que crees una cuenta en nuestros servidores, ya que no operamos ningún backend centralizado.</li>
+    </ul>
+
+    <h2>2. Datos almacenados localmente en tu dispositivo</h2>
+    <p>Toda la información relativa a tu actividad se almacena <strong>estrictamente de forma local</strong> en tu dispositivo utilizando una base de datos segura (Room) y almacenamiento interno cifrado:</p>
+    <ul>
+      <li><strong>Suscripciones y Cola de Reproducción:</strong> listas de podcasts seguidos y el orden de tus episodios pendientes.</li>
+      <li><strong>Progreso de Escucha:</strong> segundos exactos de reproducción de cada capítulo para permitir reanudar la escucha donde la dejaste.</li>
+      <li><strong>Archivos Locales y Descargas:</strong> archivos de audio descargados de internet o carpetas locales importadas desde tu dispositivo. Estos archivos nunca abandonan tu teléfono, salvo que decidas eliminarlos.</li>
+    </ul>
+
+    <h2>3. Sincronización opcional con Nextcloud / WebDAV</h2>
+    <p>La aplicación ofrece una función opcional de <strong>sincronización en la nube</strong> para que puedas mantener tus suscripciones y progreso actualizados entre varios dispositivos:</p>
+    <ul>
+      <li><strong>Control total del usuario:</strong> la sincronización se realiza exclusivamente con el servidor <strong>Nextcloud o servicio compatible con WebDAV</strong> que tú mismo configures e indiques en los ajustes de la aplicación.</li>
+      <li><strong>Credenciales cifradas:</strong> la URL de tu servidor, tu usuario y tu contraseña de aplicación se guardan de forma cifrada y local en tu dispositivo (<code>DataStore</code> / almacenamiento seguro).</li>
+      <li><strong>Cero intermediarios:</strong> tus datos de sincronización viajan de manera directa y cifrada (<code>HTTPS</code>) únicamente entre tu dispositivo y tu propio servidor (o el de tu proveedor de confianza). Nosotros no tenemos acceso a tus credenciales ni a tus datos de sincronización.</li>
+    </ul>
+
+    <h2>4. Permisos de la aplicación</h2>
+    <p>La aplicación solicita únicamente los permisos estrictamente técnicos necesarios para su funcionamiento:</p>
+    <ul>
+      <li><strong>Internet (<code>INTERNET</code>):</strong> para descargar los feeds RSS de los podcasts, las portadas y conectar con tu servidor Nextcloud (si configuras la sincronización).</li>
+      <li><strong>Acceso a almacenamiento / Selector de carpetas (<code>READ_EXTERNAL_STORAGE</code> / <code>OPEN_DOCUMENT_TREE</code>):</strong> para permitirte importar archivos de audio locales o carpetas completas como podcasts, así como exportar/importar copias de seguridad OPML.</li>
+      <li><strong>Servicio en segundo plano (<code>FOREGROUND_SERVICE</code> / <code>WorkManager</code>):</strong> para reproducir audio de forma continua y comprobar periódicamente la existencia de nuevos episodios según la frecuencia que hayas elegido en los ajustes.</li>
+    </ul>
+
+    <h2>5. Seguridad</h2>
+    <p>Implementamos medidas de seguridad técnicas para proteger la información local de tu dispositivo frente a accesos no autorizados. Al no almacenar datos en servidores propios, se elimina el riesgo de brechas de seguridad masivas por parte del desarrollador.</p>
+
+    <h2>6. Cambios en esta Política de Privacidad</h2>
+    <p>Cualquier actualización futura de esta política será reflejada en esta misma página y en el repositorio oficial del proyecto, manteniendo siempre nuestro compromiso con la privacidad radical y el software libre.</p>
+
+    <h2>7. Contacto</h2>
+    <p>Si tienes cualquier duda, pregunta o sugerencia relacionada con esta política de privacidad o con el funcionamiento de la aplicación, puedes abrir una incidencia en nuestro repositorio de código abierto o contactar a través del correo electrónico de soporte del desarrollador: <a href="mailto:proyectos@oniros.eu">proyectos@oniros.eu</a>.</p>
+
+    <h2>Licencia (GPLv3)</h2>
+    <p><strong>Mis Podcast</strong> es software libre y de código abierto (FOSS) distribuido bajo los términos de la <strong>Licencia Pública General de GNU en su versión 3 (GPLv3)</strong>. Esto significa que tienes la libertad absoluta de estudiar, modificar, compilar y redistribuir el código fuente, garantizando que el proyecto y todas sus derivadas sigan siendo siempre libres y accesibles para todo el mundo. Puedes consultar el texto completo de la licencia en el repositorio oficial.</p>
+    <h3>¿Qué implica la GPLv3?</h3>
+    <ul>
+      <li><strong>Transparencia total:</strong> quien descargue la app sabrá que el código es auditable y libre de rastreadores ocultos.</li>
+      <li><strong>Protección del copyleft:</strong> si alguien reutiliza el código para otra aplicación, está obligado a publicarla también bajo la misma licencia GPLv3, protegiendo el trabajo frente a apropiaciones privativas.</li>
+    </ul>
+  </div>
+</section>

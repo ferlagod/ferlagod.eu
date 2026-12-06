@@ -1,0 +1,59 @@
+title: Política de privacidad de Mis Curas
+description: Política de privacidad de Mis Curas: procesamiento local, sin rastreadores. Detalle del uso de cámara, Formspree y el asistente educativo con Google Gemini.
+accent: miscuras
+nav: mis-apps
+---
+<section class="section">
+  <div class="container prose">
+    <nav class="breadcrumb" aria-label="Ruta"><a href="mis-curas">Mis Curas</a><span aria-hidden="true">›</span>Política de privacidad</nav>
+    <h1>Política de privacidad: Mis Curas</h1>
+    <p class="updated">🗓️ Última actualización: 19 de junio de 2026</p>
+
+    <p>La aplicación <strong>«Mis Curas»</strong> es una herramienta de apoyo a la toma de decisiones dirigida exclusivamente a profesionales de enfermería. El diseño de este software prioriza de forma absoluta la privacidad, procesando la información de evaluación localmente y limitando las comunicaciones externas a funciones técnicas específicas debidamente declaradas.</p>
+
+    <h2>1. Recopilación y almacenamiento de datos</h2>
+    <ul>
+      <li><strong>Datos locales:</strong> la aplicación funciona mediante una base de datos local que se inicializa de forma autónoma con archivos predefinidos. No requiere conexión a servidores externos para realizar las consultas clínicas o consultar el catálogo de productos.</li>
+      <li><strong>Preferencias:</strong> los ajustes de la interfaz, como el idioma y el tema visual, se guardan exclusivamente en el almacenamiento local del dispositivo mediante mecanismos nativos del sistema operativo.</li>
+      <li><strong>Uso de la cámara (Regla Virtual y Fotografía Clínica):</strong> la aplicación solicita el permiso de cámara para la medición de heridas mediante realidad aumentada y para la captura fotográfica opcional del estado de la lesión. Tanto el flujo de vídeo efímero de la medición como las fotografías capturadas para el seguimiento evolutivo se procesan y almacenan exclusivamente en el directorio privado del dispositivo. No se transmite ninguna imagen a servidores externos ni a servicios en la nube, garantizando una privacidad clínica total.</li>
+      <li><strong>Formulario de sugerencias:</strong> la aplicación incluye un formulario opcional para proponer la adición de nuevos productos. La información introducida se transmite a través del proveedor de servicios externo Formspree, encargado de procesar la petición y redirigirla a <a href="mailto:proyectos@oniros.eu">proyectos@oniros.eu</a>. Formspree puede recopilar metadatos técnicos (como la dirección IP) estrictamente por motivos de seguridad y prevención de spam. El uso de esta función está sujeto a la política de privacidad de Formspree.</li>
+      <li><strong>Asistente Educativo IA:</strong> la aplicación incorpora una función opcional de asistencia teórica interactiva que se conecta con la API de Google Gemini. Al solicitar una aclaración, el sistema envía únicamente datos técnicos genéricos y despersonalizados extraídos de la base de datos local (fase del lecho de la herida, estado del exudado y directriz teórica de curas). Bajo ninguna circunstancia se capturan, transmiten o almacenan nombres, datos de salud, historias clínicas ni imágenes reales de pacientes. La consulta viaja de forma cifrada y segura hacia los servicios de Google AI.</li>
+      <li><strong>Privacidad del paciente e Historial evolutivo:</strong> el código de la aplicación ha sido diseñado priorizando la seguridad y la confidencialidad. Toda la información introducida, incluyendo perfiles de pacientes, características de las evaluaciones, productos seleccionados y fotografías clínicas, se guarda y persiste de forma estrictamente local en una base de datos interna del dispositivo del profesional (SQLite/Room). Estos datos sensibles jamás abandonan el dispositivo, no se sincronizan con la nube ni se comparten con terceros. El profesional sanitario es el único responsable de aplicar medidas de seguridad físicas y lógicas en su propio dispositivo para proteger dicha información.</li>
+    </ul>
+
+    <h2>2. Permisos, telemetría y servicios de terceros</h2>
+    <ul>
+      <li><strong>Permiso de Cámara:</strong> utilizado de forma restrictiva, aislado de la red y sin acceso a la memoria de almacenamiento. Solo se activa a petición del usuario para cálculos matemáticos locales.</li>
+      <li><strong>Carencia de rastreadores:</strong> no se integra ningún tipo de SDK de terceros para publicidad, rastreo de uso (trackers), herramientas de analítica comercial o recolección automatizada de errores. La privacidad es total y el código es auditable.</li>
+      <li><strong>Uso de red:</strong> el permiso de acceso a Internet del dispositivo se utiliza de forma restrictiva y exclusiva para:
+        <ul>
+          <li>Renderizar determinados recursos gráficos de la interfaz.</li>
+          <li>La transmisión unidireccional del formulario de sugerencias (Formspree).</li>
+          <li>La comunicación directa y cifrada con la API de Google Gemini para la generación de las explicaciones de texto del Asistente Educativo.</li>
+        </ul>
+      </li>
+    </ul>
+
+    <h2>3. Eliminación de datos</h2>
+    <p>La eliminación total de los datos de configuración locales o contadores de la aplicación se efectúa de forma inmediata e irreversible al ejecutar cualquiera de las siguientes acciones en el dispositivo:</p>
+    <ul>
+      <li>Desinstalar la aplicación del sistema.</li>
+      <li>Borrar la caché y los datos de la aplicación directamente desde los ajustes del sistema operativo Android.</li>
+    </ul>
+
+    <h2>4. Responsabilidad clínica y limitaciones de la IA</h2>
+    <p>La aplicación es un recurso puramente consultivo e informativo basado en las directrices de la GNEAUPP y el marco teórico TIME.</p>
+    <div class="callout callout--warn"><p>Las sugerencias automatizadas de la base de datos y las explicaciones redactadas por el Asistente Educativo IA tienen un propósito exclusivamente formativo y pedagógico. No sustituyen el juicio clínico profesional, no valoran casos reales, no prescriben tratamientos específicos y no constituyen en ningún caso un diagnóstico médico o de enfermería. El profesional sanitario a cargo es el único responsable de validar la idoneidad del protocolo antes de su aplicación real.</p></div>
+
+    <h2>5. Contacto y transparencia</h2>
+    <p>Para cualquier consulta técnica relacionada con esta política de privacidad, el tratamiento de datos o el funcionamiento del código abierto, es posible utilizar los siguientes canales oficiales:</p>
+    <ul>
+      <li><strong>Desarrollador:</strong> <a href="sobre-mi">ferlagod</a></li>
+      <li><strong>Correo electrónico:</strong> <a href="mailto:proyectos@oniros.eu">proyectos@oniros.eu</a></li>
+      <li><strong>Código fuente auditable:</strong> <a href="https://github.com/ferlagod/miscuras" rel="noopener" target="_blank">https://github.com/ferlagod/miscuras</a></li>
+    </ul>
+    <hr>
+    <p class="muted">🌐 Explora mis proyectos en <a href="https://github.com/ferlagod" rel="noopener" target="_blank">GitHub</a> · <a href="https://liberapay.com/ferlagod" rel="noopener" target="_blank">Apóyame en Liberapay</a> · <a href="https://frikiverse.zone/@ferlagod" rel="me noopener" target="_blank">Mastodon</a><br>
+    Desarrollado con ❤️ y mucho café por ferlagod. Contenido bajo licencia <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener" target="_blank">CC BY-SA 4.0</a>.</p>
+  </div>
+</section>

@@ -1,0 +1,119 @@
+title: Mis 2FA
+description: Mis 2FA, códigos de verificación en dos pasos (TOTP, HOTP, Steam) para Android, libres (GPL v3), cifrados y con copia de extremo a extremo en tu propio Nextcloud.
+accent: mis2fa
+nav: mis-apps
+og_image: mis2fa-logo-grande.webp
+---
+<section class="hero">
+  <div class="container hero-grid">
+    <div>
+      <nav class="breadcrumb" aria-label="Ruta"><a href="mis-apps">Mis Apps</a><span aria-hidden="true">›</span>Mis 2FA</nav>
+      <h1>Mis 2FA</h1>
+      <p class="lead">Mis 2FA genera los códigos de 6 u 8 cifras que te piden las webs al iniciar sesión, como Google Authenticator o Ente Auth. La diferencia: es software libre (GPL v3), no necesita cuenta en ningún servicio, y si quieres guarda una copia cifrada de extremo a extremo en tu Nextcloud. Si pierdes el móvil, instalas la app en otro, conectas tu Nextcloud y tus códigos vuelven.</p>
+      <p>Forma parte de la familia Mis Apps junto a <a href="mis-notas">Mis Notas</a> y <a href="mis-podcast">Mis Podcast</a>.</p>
+      <div class="btn-row">
+        <a class="btn btn-primary" href="https://github.com/ferlagod/mis_2fa/releases" rel="noopener" target="_blank">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg>APK Android</a>
+        <a class="btn btn-ghost" href="https://github.com/ferlagod/mis_2fa" rel="noopener" target="_blank">Código fuente</a>
+      </div>
+    </div>
+    <div class="hero-media round"><img src="assets/img/mis2fa-logo-grande.webp" alt="Logotipo de Mis 2FA" fetchpriority="high"></div>
+  </div>
+</section>
+
+<section class="section section--alt">
+  <div class="container">
+    <div class="section-head reveal"><span class="eyebrow">Características</span><h2>Rápida, completa y tuya</h2></div>
+    <div class="grid grid-2">
+      <ul class="checklist reveal">
+        <li><strong>Añadir cuentas en un segundo:</strong> escanea el QR con la cámara, léelo de una captura de pantalla o escribe la clave. También abre enlaces <code>otpauth://</code> de otras apps (pidiendo confirmación).</li>
+        <li><strong>Importa desde otras apps:</strong> Google Authenticator (QR de «Transferir cuentas», también en varios lotes), Aegis y 2FAS (exportación sin cifrar), Ente Auth (exportación en texto), Bitwarden, Proton Pass y cualquier lista de enlaces <code>otpauth://</code>.</li>
+        <li><strong>Todos los tipos de código:</strong> TOTP (por tiempo), HOTP (por contador) y Steam Guard; SHA-1, SHA-256 y SHA-512; de 4 a 10 cifras; cualquier periodo.</li>
+        <li><strong>Pensada para usarse rápido:</strong> toca un código para copiarlo, mira el siguiente código cuando al actual le quedan pocos segundos, anillo de cuenta atrás que se pone rojo al final, búsqueda que ignora acentos, cuentas fijadas arriba.</li>
+        <li><strong>Papelera sin vaciado automático:</strong> borrar una cuenta por error nunca hace que la pierdas. Al mandar algo a la papelera puedes pulsar «Deshacer».</li>
+      </ul>
+      <ul class="checklist reveal">
+        <li><strong>Transferir una cuenta</strong> a otro dispositivo mostrando su QR (pide tu huella antes).</li>
+        <li><strong>Copias de seguridad:</strong> exportación cifrada con contraseña (recomendada) o en texto <code>otpauth://</code> para cambiar de app.</li>
+        <li><strong>Sincronización con Nextcloud (WebDAV)</strong> automática: al hacer un cambio, al abrir la app y cada pocas horas en segundo plano.</li>
+        <li><strong>Diseño de la familia Mis Apps:</strong> tipografías Outfit e Inter, azul acero del logo como color principal con acentos menta y lavanda, tema claro, oscuro o del sistema con opción de negro puro AMOLED, e icono temático en Android 13+.</li>
+        <li>Disponible en <strong>español, inglés, francés, alemán e italiano</strong>.</li>
+        <li><strong>Sin anuncios, sin rastreadores, sin servicios de Google</strong> (el escáner usa ZXing, no ML Kit).</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="grid grid-2">
+      <article class="feature reveal">
+        <span class="feature-emoji" aria-hidden="true">🔐</span>
+        <h2 style="font-size:1.4rem">Seguridad</h2>
+        <ul>
+          <li>En el teléfono, las cuentas se guardan cifradas con AES-256-GCM usando una clave del Android Keystore (en el chip seguro StrongBox si el móvil lo tiene). Esa clave no puede salir del dispositivo: ni la propia app puede leerla.</li>
+          <li>Bloqueo de la app con biometría fuerte (clase 3) o el PIN del dispositivo, inmediato o tras 1 o 5 minutos en segundo plano.</li>
+          <li>Antes de exportar o mostrar un QR se vuelve a pedir la huella o el PIN.</li>
+          <li>Capturas de pantalla bloqueadas y contenido oculto en «Recientes» (desactivable).</li>
+          <li>Portapapeles: los códigos se marcan como sensibles (Android 13+ no los muestra en la vista previa) y se borran a los 30 segundos.</li>
+          <li>Opción de ocultar los códigos hasta tocarlos.</li>
+          <li>Sin copia en la nube de Google ni transferencia entre dispositivos: la copia es tuya, en tu Nextcloud o en el fichero que exportes.</li>
+          <li>Solo HTTPS: la app rechaza servidores <code>http://</code>.</li>
+        </ul>
+        <p>Los detalles están en <a href="https://github.com/ferlagod/mis_2fa/blob/main/SECURITY.md" rel="noopener" target="_blank">SECURITY.md</a> y en el <a href="https://github.com/ferlagod/mis_2fa/blob/main/docs/SYNC_FORMAT.md" rel="noopener" target="_blank">formato de sincronización</a>.</p>
+      </article>
+      <article class="feature reveal">
+        <span class="feature-emoji" aria-hidden="true">🛟</span>
+        <h2 style="font-size:1.4rem">Cómo nunca pierdes un código</h2>
+        <p>Varias capas, de la más cercana a la más lejana:</p>
+        <ol class="steps">
+          <li><strong>Escritura atómica:</strong> si el móvil se apaga mientras se guarda, se conserva la versión anterior completa.</li>
+          <li><strong>Instantáneas automáticas cifradas</strong> en el dispositivo (hasta 15, como mucho una por hora). Si el fichero principal se daña, la app se recupera sola de la más reciente.</li>
+          <li><strong>Papelera</strong> sin vaciado automático.</li>
+          <li><strong>Nextcloud:</strong> copia cifrada que se actualiza en cuanto cambias algo. Nextcloud además guarda versiones anteriores del fichero.</li>
+          <li><strong>Sincronización que solo suma:</strong> que una cuenta falte en el servidor (o en otro móvil) nunca la borra. Solo un borrado definitivo hecho por ti desde la papelera se propaga.</li>
+          <li><strong>Exportación cifrada manual,</strong> para guardar donde quieras.</li>
+        </ol>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section section--alt">
+  <div class="container narrow">
+    <div class="section-head reveal"><span class="eyebrow">Guía</span><h2>Conectar con Nextcloud</h2></div>
+    <ol class="steps reveal">
+      <li>En la web de tu Nextcloud ve a <strong>Ajustes personales → Seguridad → Dispositivos y sesiones</strong> y crea una contraseña de aplicación (por ejemplo «Mis 2FA»). No uses tu contraseña normal.</li>
+      <li>En la app, abre <strong>Ajustes (engranaje) → Sincronización</strong> e introduce:
+        <ul>
+          <li><strong>Servidor:</strong> la dirección de tu Nextcloud, p. ej. <code>https://nube.ejemplo.com</code>. También puedes pegar una URL WebDAV completa (<code>https://…/remote.php/dav/files/usuario/carpeta</code>).</li>
+          <li><strong>Usuario</strong> y la <strong>contraseña de aplicación</strong> del paso 1.</li>
+          <li><strong>Contraseña maestra:</strong> la que cifra tus códigos (mínimo 8 caracteres).</li>
+        </ul>
+      </li>
+      <li>Pulsa <strong>Conectar y cifrar</strong>. La app crea la carpeta <code>Mis2FA</code> en tu Nextcloud y sube tus cuentas cifradas en <code>Mis2FA/vault.json</code>.</li>
+    </ol>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container narrow">
+    <h2 class="reveal">Créditos</h2>
+    <ul class="reveal">
+      <li>Tipografías <a href="https://github.com/Outfitio/Outfit-Fonts" rel="noopener" target="_blank">Outfit</a> (© 2021 The Outfit Project Authors) e <a href="https://github.com/rsms/inter" rel="noopener" target="_blank">Inter</a> (© 2016 The Inter Project Authors), bajo la <a href="https://openfontlicense.org/" rel="noopener" target="_blank">SIL Open Font License 1.1</a>. La licencia va incluida en los propios ficheros de fuente.</li>
+      <li>Lectura y generación de códigos QR con <a href="https://github.com/zxing/zxing" rel="noopener" target="_blank">ZXing</a> (Apache 2.0).</li>
+    </ul>
+    <div class="callout callout--info reveal">
+      <h3>Licencia</h3>
+      <p>Copyright © 2026 ferlagod</p>
+      <p>Este programa es software libre: puedes redistribuirlo y/o modificarlo bajo los términos de la Licencia Pública General de GNU publicada por la Free Software Foundation, ya sea la versión 3 de la Licencia o (a tu elección) cualquier versión posterior.</p>
+      <p>Se distribuye con la esperanza de que sea útil, pero SIN NINGUNA GARANTÍA; ni siquiera la garantía implícita de COMERCIABILIDAD o IDONEIDAD PARA UN PROPÓSITO PARTICULAR. Consulta el fichero <a href="https://github.com/ferlagod/mis_2fa/blob/main/LICENSE" rel="noopener" target="_blank">LICENSE</a> para más detalles.</p>
+    </div>
+    <p class="reveal">Política de privacidad: <a href="politica-privacidad-mis-2fa">pincha aquí</a>.</p>
+    <p class="muted reveal" style="font-size:.92rem">Nextcloud es una marca registrada de Nextcloud GmbH. Este proyecto no está afiliado a Nextcloud GmbH, Google, Ente, Aegis, 2FAS ni Valve.</p>
+    <div class="cta reveal" style="margin-top:2rem">
+      <div><h2>Descarga Mis 2FA</h2><p>APK para Android desde las versiones publicadas en GitHub.</p></div>
+      <div class="btn-row" style="margin:0"><a class="btn btn-ghost" href="https://github.com/ferlagod/mis_2fa/releases" rel="noopener" target="_blank">APK Android</a></div>
+    </div>
+  </div>
+</section>

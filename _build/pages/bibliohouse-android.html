@@ -1,0 +1,148 @@
+title: BiblioHouse Android
+description: BiblioHouse Android, app nativa y libre para catalogar tu colección de libros con Kotlin y Material 3. Escáner ISBN, lector, sagas, préstamos y sincronización WebDAV.
+accent: bibliohouse
+nav: bibliohouse
+og_image: bibliohouse-android-logo.webp
+---
+<section class="hero">
+  <div class="container hero-grid">
+    <div>
+      <nav class="breadcrumb" aria-label="Ruta"><a href="bibliohouse">BiblioHouse</a><span aria-hidden="true">›</span>Android</nav>
+      <h1>BiblioHouse <span class="accent">Android</span></h1>
+      <p class="lead">BiblioHouse Android es una aplicación moderna, nativa y de código abierto para catalogar, gestionar y disfrutar de tu colección de libros físicos y digitales. Desarrollada en Kotlin con Jetpack Compose y Material Design 3, ofrece una experiencia fluida, rápida y respetuosa con tu privacidad.</p>
+      <p>La aplicación es completamente interoperable con la versión de escritorio de BiblioHouse, sincronizando catálogos, carátulas, préstamos, seguimiento de lectura y notas mediante tu propio servidor privado Nextcloud (WebDAV) sin intermediarios ni recopilación de datos de terceros.</p>
+      <div class="btn-row">
+        <span class="btn btn-primary is-disabled" aria-disabled="true">Próximamente</span>
+        <a class="btn btn-ghost" href="bibliohouse-escritorio">Ver la versión de escritorio</a>
+      </div>
+    </div>
+    <div class="hero-media rounded"><img src="assets/img/bibliohouse-android-logo.webp" alt="Logotipo de BiblioHouse Android" fetchpriority="high"></div>
+  </div>
+</section>
+
+<section class="section section--alt">
+  <div class="container">
+    <div class="section-head reveal"><span class="eyebrow">Capturas</span><h2>Tu biblioteca en el bolsillo</h2></div>
+<!--gallery:phones
+bibliohouse-android-1.webp | Catálogo de la biblioteca
+bibliohouse-android-2.webp | Métricas y reto de lectura anual
+bibliohouse-android-3.webp | Gestor de sagas y series
+bibliohouse-android-4.webp | Préstamos y devoluciones
+-->
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Características principales</span>
+      <h2>Todo lo que hace BiblioHouse Android</h2>
+      <ul class="toc">
+        <li><a href="#catalogo">📚 Catálogo</a></li>
+        <li><a href="#lectura">📖 Lectura</a></li>
+        <li><a href="#sagas">⚡ Sagas</a></li>
+        <li><a href="#prestamos">👥 Préstamos</a></li>
+        <li><a href="#privacidad">🔒 Privacidad</a></li>
+      </ul>
+    </div>
+    <div class="grid grid-2">
+      <article class="feature reveal" id="catalogo">
+        <span class="feature-emoji" aria-hidden="true">📚</span>
+        <h3>Catálogo de Biblioteca Personal</h3>
+        <ul>
+          <li>Vista flexible en cuadrícula o lista detallada.</li>
+          <li>Organización por estanterías personalizadas (<em>Favoritos</em>, <em>Clásicos</em>, <em>Ciencia Ficción</em>…).</li>
+          <li>Filtros instantáneos por estado de lectura (<em>Pendiente</em>, <em>Leyendo</em>, <em>Leído</em>, <em>Abandonado</em>).</li>
+          <li>Múltiples criterios de ordenación: recientes, título, autor, valoración, número de páginas y progreso.</li>
+        </ul>
+      </article>
+      <article class="feature reveal">
+        <span class="feature-emoji" aria-hidden="true">🔍</span>
+        <h3>Búsqueda y Autocompletado Online</h3>
+        <p>Consulta automática de metadatos, sinopsis y portadas en alta resolución mediante APIs abiertas (OpenLibrary, Google Books e Inventaire).</p>
+        <h3 style="margin-top:1.2rem">📷 Escáner de Código de Barras (ISBN)</h3>
+        <p>Reconocimiento ultrarrápido en tiempo real mediante AndroidX CameraX y ZXing (100% software libre, sin dependencias privativas de Google Play Services y totalmente compatible con las directrices de F-Droid).</p>
+      </article>
+      <article class="feature reveal" id="lectura">
+        <span class="feature-emoji" aria-hidden="true">📖</span>
+        <h3>Seguimiento de Lectura y Lector Digital</h3>
+        <ul>
+          <li>Marcador de página actual, porcentaje completado y progreso relativo.</li>
+          <li>Lector digital integrado con control tipográfico dinámico y modos cromáticos confortables (<em>Claro</em>, <em>Sepia</em>, <em>Noche</em>).</li>
+          <li>Diario de citas y notas de lectura asociadas a cada ejemplar.</li>
+        </ul>
+      </article>
+      <article class="feature reveal" id="sagas">
+        <span class="feature-emoji" aria-hidden="true">⚡</span>
+        <h3>Gestor de Sagas y Colecciones</h3>
+        <ul>
+          <li>Agrupación automática de libros por series y orden de entrega.</li>
+          <li>Detección visual de volúmenes intermedios faltantes en tu colección.</li>
+          <li>Búsqueda en internet para completar entregas faltantes y añadirlas al catálogo o a la lista de deseos con un toque.</li>
+        </ul>
+      </article>
+      <article class="feature reveal">
+        <span class="feature-emoji" aria-hidden="true">🎁</span>
+        <h3>Lista de Deseos (Wishlist)</h3>
+        <p>Registro de libros pendientes de adquisición con transferencia inmediata a la biblioteca personal una vez comprados o regalados.</p>
+      </article>
+      <article class="feature reveal" id="prestamos">
+        <span class="feature-emoji" aria-hidden="true">👥</span>
+        <h3>Gestión de Socios y Préstamos</h3>
+        <ul>
+          <li>Fichero de socios y usuarios de la biblioteca con número identificativo.</li>
+          <li>Control de préstamos activos e histórico de devoluciones con contador de días y alertas de vencimiento.</li>
+        </ul>
+      </article>
+      <article class="feature reveal">
+        <span class="feature-emoji" aria-hidden="true">📊</span>
+        <h3>Métricas y Reto de Lectura Anual</h3>
+        <ul>
+          <li>Cuadro de mando con número total de libros, páginas leídas, préstamos y valoración media.</li>
+          <li>Gráfico de distribución porcentual por estado de lectura.</li>
+          <li>Reto de lectura anual configurable con barra de avance y porcentaje de logro.</li>
+        </ul>
+      </article>
+      <article class="feature reveal">
+        <span class="feature-emoji" aria-hidden="true">☁️</span>
+        <h3>Sincronización WebDAV (Nextcloud)</h3>
+        <ul>
+          <li>Sincronización incremental bidireccional mediante protocolo estándar WebDAV.</li>
+          <li>Compatibilidad total con la base de datos de la versión de escritorio de BiblioHouse.</li>
+          <li>Subida y descarga de carátulas almacenadas localmente.</li>
+        </ul>
+      </article>
+      <article class="feature reveal">
+        <span class="feature-emoji" aria-hidden="true">🌐</span>
+        <h3>Internacionalización Completa (14 idiomas)</h3>
+        <p>Soporte para cambio de idioma en caliente y configuración nativa de idioma por aplicación en Android 13+.</p>
+        <p>Español, English, Galego, Català, Euskara, Français, Deutsch, Italiano, Português, 中文 (Chino), 日本語 (Japonés), Русский (Ruso), العربية (Árabe) y हिन्दी (Hindi).</p>
+      </article>
+      <article class="feature reveal">
+        <span class="feature-emoji" aria-hidden="true">🎨</span>
+        <h3>Diseño Moderno y Accesible</h3>
+        <ul>
+          <li>Desarrollado con Material 3.</li>
+          <li>Temas Claro, Oscuro y adaptación dinámica al tema del Sistema.</li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section section--alt" id="privacidad">
+  <div class="container narrow">
+    <div class="section-head reveal"><span class="eyebrow">🔒 Privacidad y seguridad</span><h2>Privacidad por diseño</h2>
+      <p>BiblioHouse Android está diseñado bajo la filosofía de privacidad por diseño:</p></div>
+    <ul class="checklist reveal">
+      <li><strong>Sin rastreadores ni telemetría:</strong> la aplicación no incluye bibliotecas de analítica ni publicidad.</li>
+      <li><strong>Tus datos son tuyos:</strong> toda la información se almacena de forma local en tu dispositivo y se sincroniza únicamente con el servidor WebDAV privado que tú configures.</li>
+      <li><strong>Código abierto auditable:</strong> cualquier persona puede inspeccionar, compilar y verificar el código fuente.</li>
+    </ul>
+    <div class="callout callout--info reveal">
+      <p>Este proyecto, al igual que la app de escritorio, es software libre: puedes redistribuirlo y/o modificarlo bajo los términos de la Licencia Pública General GNU (GNU GPL) publicada por la Free Software Foundation, versión 3 de la Licencia (o a tu elección, cualquier versión posterior).</p>
+    </div>
+    <p class="center"><span class="tag" style="font-size:1rem;padding:.5rem 1.2rem">📱 Descarga: PRONTO</span></p>
+    <p class="center muted"><a href="políticas-privacidad-bibliohouse">Política de privacidad de BiblioHouse</a></p>
+  </div>
+</section>

@@ -1,0 +1,86 @@
+title: Mis Curas
+description: Mis Curas, app libre para Android que ayuda a profesionales de enfermería a seleccionar apósitos según directrices GNEAUPP y el catálogo del SAS. 100% offline.
+accent: miscuras
+nav: mis-apps
+og_image: miscuras-banner.webp
+---
+<section class="hero">
+  <div class="container hero-grid">
+    <div>
+      <nav class="breadcrumb" aria-label="Ruta"><a href="mis-apps">Mis Apps</a><span aria-hidden="true">›</span>Mis Curas</nav>
+      <h1>Mis Curas</h1>
+      <p class="lead">Mis Curas es una aplicación móvil moderna y ligera construida con Android, Kotlin y Jetpack Compose, diseñada exclusivamente como una herramienta de apoyo a la toma de decisiones clínicas para profesionales de enfermería en el tratamiento de heridas crónicas y agudas.</p>
+      <p>Las recomendaciones sugeridas por la aplicación se fundamentan estrictamente en las directrices y documentos de consenso del <strong>GNEAUPP</strong> (Grupo Nacional para el Estudio y Asesoramiento en Úlceras por Presión y Heridas Crónicas) y en el catálogo habitual de productos del <strong>Servicio Andaluz de Salud (SAS)</strong>.</p>
+      <div class="store-badges">
+        <a href="https://play.google.com/store/apps/details?id=com.ferlagod.miscuras" rel="noopener" target="_blank"><img src="assets/img/badge-google-play.png" alt="Disponible en Google Play" height="56"></a>
+        <a class="btn btn-ghost" href="https://github.com/ferlagod/miscuras" rel="noopener" target="_blank">Código en GitHub</a>
+      </div>
+    </div>
+    <div class="hero-media round"><img src="assets/img/miscuras-logo.webp" alt="Logotipo de Mis Curas, guía de apósitos para enfermeras" fetchpriority="high"></div>
+  </div>
+</section>
+
+<section class="section section--alt">
+  <div class="container">
+<!--gallery:wide
+miscuras-banner.webp | Mis Curas, guía de apósitos para enfermeras
+miscuras-1.webp | Privacidad total, sin nube: funcionamiento 100% local
+miscuras-2.webp | Alertas de seguridad clínica
+miscuras-3.webp | Enciclopedia de heridas
+-->
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head reveal"><span class="eyebrow">🌟 Características principales</span><h2>Decisiones clínicas más seguras</h2></div>
+    <div class="grid grid-3">
+      <article class="feature reveal"><span class="feature-emoji" aria-hidden="true">🩺</span><h3>Selector Clínico</h3><p>Evalúa el estado del lecho de la herida, el nivel de exudado y la presencia de signos de infección para obtener recomendaciones instantáneas.</p></article>
+      <article class="feature reveal"><span class="feature-emoji" aria-hidden="true">🔗</span><h3>Soporte de Múltiples Familias</h3><p>Capacidad única para recomendar múltiples familias de apósitos compatibles simultáneamente (ej. <em>Hidrogeles</em> combinados con <em>Desbridantes Enzimáticos</em>), unificando los resultados en una sola lista visual.</p></article>
+      <article class="feature reveal"><span class="feature-emoji" aria-hidden="true">📦</span><h3>Catálogo de Productos SAS</h3><p>Información exhaustiva de apósitos reales con su código nacional (CN), fabricante, medidas comerciales exactas y mecanismo de acción detallado.</p></article>
+      <article class="feature reveal"><span class="feature-emoji" aria-hidden="true">⚠️</span><h3>Control de Interacciones</h3><p>Alerta al profesional sobre posibles incompatibilidades, interacciones y precauciones entre apósitos y otros productos antes de la aplicación.</p></article>
+      <article class="feature reveal"><span class="feature-emoji" aria-hidden="true">🎨</span><h3>Interfaz de Alta Calidad</h3><p>Diseño fluido, premium y minimalista adaptado por defecto a Tema Oscuro y con soporte completo para Tema Claro o del Sistema.</p></article>
+      <article class="feature reveal"><span class="feature-emoji" aria-hidden="true">🌐</span><h3>Soporte Multi-idioma</h3><p>Traducido de forma instantánea a Español, Inglés y Portugués.</p></article>
+      <article class="feature reveal"><span class="feature-emoji" aria-hidden="true">🔌</span><h3>Funcionamiento 100% Offline</h3><p>Toda la base de datos de productos y reglas clínicas se aloja en una base de datos local Room SQLite, permitiendo su uso en entornos hospitalarios o de atención domiciliaria sin necesidad de conexión a Internet.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="section section--alt">
+  <div class="container">
+    <div class="section-head reveal"><span class="eyebrow">🛠️ Tecnologías y arquitectura</span><h2>Cómo está hecho</h2></div>
+    <ul class="tech-list reveal">
+      <li><strong>Lenguaje</strong><span>Kotlin</span></li>
+      <li><strong>Diseño UI</strong><span>Jetpack Compose (Material Design 3)</span></li>
+      <li><strong>Base de Datos Local</strong><span>Room Database (SQLite) con carga automatizada de catálogos mediante parseo de ficheros raw CSV.</span></li>
+      <li><strong>Persistencia de Preferencias</strong><span>SharedPreferences para recordar la configuración de tema e idioma.</span></li>
+      <li><strong>Carga de Imágenes</strong><span>Coil, optimizando el renderizado y la memoria de las miniaturas de apósitos locales.</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container narrow">
+    <h2 class="reveal">⚖️ Licencia y propiedad de los datos</h2>
+    <p class="reveal">Este proyecto se divide en dos componentes diferenciados bajo las siguientes condiciones legales:</p>
+    <ul class="checklist reveal">
+      <li><strong>Código Fuente (Software):</strong> este proyecto es software libre y se distribuye bajo los términos de la licencia GNU GPLv3. Consultar el archivo LICENSE para más detalles. Puedes estudiar el código, auditarlo y contribuir a su desarrollo en <a href="https://github.com/ferlagod/miscuras" rel="noopener" target="_blank">GitHub</a>.</li>
+      <li><strong>Datos Clínicos y de Catálogo (Contenido):</strong> los datos de los productos y el catálogo no son libres. El archivo de productos recopila información comercial, códigos nacionales y marcas registradas protegidos por sus respectivos fabricantes y distribuidores de salud. Queda prohibida la explotación comercial o redistribución masiva de este catálogo de datos sin autorización explícita.</li>
+    </ul>
+
+    <div class="callout callout--warn reveal">
+      <h3>⚠️ Descargo de Responsabilidad (Disclaimer)</h3>
+      <p>Esta aplicación no sustituye en ningún caso el juicio clínico, la valoración directa de la herida por parte del personal de enfermería ni la evaluación integral del paciente. La selección final del apósito o tratamiento es responsabilidad exclusiva del profesional sanitario a cargo, quien debe considerar las características individuales y alergias de cada caso.</p>
+      <p>El desarrollador no asume ninguna responsabilidad por decisiones clínicas tomadas con base en la información proporcionada en esta aplicación, ni por la evolución, complicaciones o resultados derivados de los tratamientos aquí sugeridos.</p>
+    </div>
+
+    <h2 class="reveal" style="margin-top:2.5rem">💙 Apoyar y contactar al desarrollador</h2>
+    <p class="reveal">Si esta herramienta te resulta útil en tu práctica diaria o quieres contribuir al proyecto, puedes hacerlo mediante los siguientes canales oficiales:</p>
+    <ul class="checklist reveal">
+      <li>💬 <strong>Contacto y Comunidad:</strong> sígueme en el Fediverso a través de <a href="https://frikiverse.zone/@ferlagod" rel="me noopener" target="_blank">Frikiverse (Mastodon)</a>.</li>
+      <li>💻 <strong>Desarrollo:</strong> consulta el repositorio del código en <a href="https://github.com/ferlagod/miscuras" rel="noopener" target="_blank">GitHub</a>.</li>
+    </ul>
+    <p class="reveal">Política de privacidad <a href="politica-privacidad-mis-curas">aquí</a>.</p>
+    <p class="center muted">Desarrollado con ❤️ y mucho café por <a href="sobre-mi">ferlagod</a>.</p>
+  </div>
+</section>

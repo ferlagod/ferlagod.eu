@@ -1,0 +1,67 @@
+title: Política de privacidad de Mis Marcadores
+description: Política de privacidad de Mis Marcadores: sin servidores propios, sin rastreadores ni publicidad. Tus marcadores se guardan en tu dispositivo y, si quieres, en tu Nextcloud.
+accent: mismarcadores
+nav: mis-apps
+---
+<section class="section">
+  <div class="container prose">
+    <nav class="breadcrumb" aria-label="Ruta"><a href="mis-marcadores">Mis Marcadores</a><span aria-hidden="true">›</span>Política de privacidad</nav>
+    <h1>Política de privacidad de Mis Marcadores</h1>
+    <p class="updated">🗓️ Última actualización: 16 de noviembre de 2026</p>
+
+    <p><strong>Mis Marcadores</strong> es una aplicación gratuita y de código abierto (licencia GNU GPL v3 o posterior) desarrollada por <a href="sobre-mi">ferlagod</a> para gestionar marcadores y enlaces en dispositivos Android bajo una arquitectura <em>local-first</em>.</p>
+
+    <div class="callout callout--info">
+      <h3>Resumen rápido</h3>
+      <ul>
+        <li><strong>No recopilamos datos personales:</strong> el desarrollador no dispone de servidores propios ni recibe, almacena, analiza ni vende ningún dato tuyo.</li>
+        <li><strong>Sin rastreadores ni publicidad:</strong> la aplicación no incluye SDKs de analítica, telemetría, publicidad ni servicios de terceros.</li>
+        <li><strong>Tus datos están bajo tu control:</strong> todos los marcadores, carpetas, etiquetas y notas se guardan localmente en tu dispositivo y, solo si tú lo configuras, se sincronizan con el servidor <strong>Nextcloud</strong> que tú elijas.</li>
+      </ul>
+    </div>
+
+    <h2>Datos que maneja la aplicación y dónde se almacenan</h2>
+    <h3>Almacenamiento local en tu dispositivo</h3>
+    <ul>
+      <li><strong>Marcadores, carpetas, etiquetas y notas:</strong> se guardan en una base de datos local dentro del almacenamiento privado de la aplicación en tu dispositivo Android. Estos datos están excluidos de la copia de seguridad automática en la nube de Google.</li>
+      <li><strong>Credenciales de Nextcloud (opcional):</strong> si decides conectar una cuenta de Nextcloud, la dirección del servidor, tu nombre de usuario y la contraseña de aplicación se almacenan únicamente en tu dispositivo de forma cifrada mediante <code>EncryptedSharedPreferences</code> y el <code>Android Keystore</code> (AES-256).</li>
+      <li><strong>Copias de seguridad locales:</strong> cuando exportas tus marcadores o activas la copia automática diaria, los ficheros se guardan exclusivamente en la carpeta de tu dispositivo que tú selecciones mediante el selector del sistema Android.</li>
+    </ul>
+
+    <h3>Conexiones de red</h3>
+    <p>La aplicación solo realiza conexiones a Internet en los siguientes casos controlados por el usuario:</p>
+    <ul>
+      <li><strong>Sincronización con Nextcloud (opcional):</strong> si configuras un servidor Nextcloud propio o de tu confianza, la aplicación se conecta directamente a dicho servidor mediante el protocolo <strong>WebDAV sobre HTTPS</strong> para subir y descargar tus carpetas y marcadores (en la carpeta <code>MisMarcadores/</code>). Los marcadores se almacenan en tu servidor Nextcloud en formato JSON legible (sin cifrado de extremo a extremo), por lo que quedan sujetos a la política de privacidad y administración del servidor Nextcloud que utilices.</li>
+      <li><strong>Obtención de metadatos, iconos y vistas previas de enlaces:</strong> al añadir un enlace o mostrar tus marcadores, la aplicación puede conectarse <strong>directamente a la página web del enlace guardado</strong> (igual que haría un navegador web) para leer su título, descripción, icono (<em>favicon</em>) e imagen de vista previa. No se utiliza ningún servidor intermediario de terceros para extraer estos datos. Puedes desactivar estas conexiones en cualquier momento desde <strong>Ajustes → Enlaces</strong> («Obtener datos de la página» y «Mostrar iconos y vistas previas»).</li>
+      <li><strong>Comprobación de enlaces rotos (bajo demanda):</strong> solo cuando pulsas manualmente la opción «Comprobar enlaces» en Ajustes, la aplicación realiza una petición directa a cada dirección guardada para verificar si sigue activa.</li>
+    </ul>
+
+    <h2>Permisos del dispositivo</h2>
+    <ul>
+      <li><strong><code>INTERNET</code> y <code>ACCESS_NETWORK_STATE</code>:</strong> necesarios únicamente para sincronizar con tu servidor Nextcloud y para descargar los metadatos e iconos de las páginas web que guardas.</li>
+      <li><strong><code>USE_BIOMETRIC</code> (huella, rostro o PIN del dispositivo):</strong> se utiliza exclusivamente de forma local a través del sistema de autenticación de Android cuando activas la opción «Bloqueo de la app» en Ajustes. La aplicación nunca accede a tus datos biométricos; solo recibe del sistema operativo la confirmación de si el desbloqueo ha sido correcto.</li>
+      <li><strong>Portapapeles:</strong> al abrir la pantalla de nuevo marcador, la aplicación puede comprobar localmente si el portapapeles contiene una dirección web para ofrecerte pegarla con un toque. El contenido del portapapeles nunca sale del dispositivo.</li>
+    </ul>
+
+    <h2>Compartición de datos con terceros</h2>
+    <p>Mis Marcadores no comparte ningún dato con terceros. No existen cuentas del desarrollador, servidores intermedios, redes publicitarias ni herramientas de seguimiento.</p>
+
+    <h2>Eliminación de tus datos</h2>
+    <p>Tienes control total sobre tus datos en todo momento:</p>
+    <ul>
+      <li>Puedes borrar marcadores, carpetas o vaciar la papelera directamente desde la aplicación.</li>
+      <li>Puedes desconectar tu cuenta de Nextcloud desde <strong>Ajustes → Sincronización con Nextcloud</strong>, lo que elimina inmediatamente las credenciales guardadas en el dispositivo.</li>
+      <li>Al desinstalar la aplicación, Android elimina automáticamente toda la base de datos interna, las preferencias y las credenciales almacenadas en el dispositivo (salvo los ficheros de exportación o copias de seguridad que hayas guardado manualmente en carpetas externas).</li>
+    </ul>
+
+    <h2>Cambios en esta política</h2>
+    <p>Cualquier cambio futuro en esta política de privacidad se publicará en el repositorio oficial del proyecto junto con el código fuente de la aplicación.</p>
+
+    <h2>Contacto y código fuente</h2>
+    <p>El código fuente completo de la aplicación es público y puede auditarse en:</p>
+    <ul>
+      <li><strong>Repositorio oficial:</strong> <a href="https://github.com/ferlagod/mis_marcadores" rel="noopener" target="_blank">https://github.com/ferlagod/mis_marcadores</a></li>
+      <li><strong>Contacto / Incidencias:</strong> <a href="https://github.com/ferlagod/mis_marcadores/issues" rel="noopener" target="_blank">https://github.com/ferlagod/mis_marcadores/issues</a></li>
+    </ul>
+  </div>
+</section>
