@@ -8,6 +8,7 @@ og_image: bibliohouse-banner.webp
   <div class="container hero-grid">
     <div>
       <span class="eyebrow">Biblioteca personal · Software libre</span>
+      <span class="release-pill">Versión <!--version:ferlagod/BiblioHouse--></span>
       <h1>BiblioHouse</h1>
       <p class="lead">BiblioHouse es un gestor de biblioteca personal moderno, rápido y de código abierto desarrollado en Java. Diseñado para amantes de la lectura y coleccionistas que exigen un control absoluto sobre sus datos: todo se procesa y almacena en local, garantizando tu privacidad y la soberanía digital de tu colección.</p>
       <div class="btn-row">
@@ -42,6 +43,44 @@ og_image: bibliohouse-banner.webp
 
 <section class="section">
   <div class="container">
+    <div class="section-head reveal"><span class="eyebrow">⚡ Novedades 2.2 – 2.3</span><h2>Más rápido, más accesible, más tuyo</h2></div>
+    <div class="grid grid-2">
+      <article class="feature reveal">
+        <span class="feature-emoji" aria-hidden="true">⌨️</span>
+        <h3>Paleta de comandos universal</h3>
+        <p>Pulsa <kbd>Ctrl</kbd> + <kbd>K</kbd> (<kbd>⌘</kbd> + <kbd>K</kbd> en macOS) y aparece un buscador flotante al estilo Spotlight o Raycast para encontrar libros por título, autor o género y ejecutar acciones desde cualquier lugar. Además, atajos universales e integración con el menú nativo de macOS.</p>
+      </article>
+      <article class="feature reveal">
+        <span class="feature-emoji" aria-hidden="true">♿</span>
+        <h3>Accesibilidad WCAG AA/AAA</h3>
+        <p>Selector de densidad y escala tipográfica (<em>Compacto</em>, <em>Estándar</em>, <em>Grande</em>), temas de <strong>alto contraste</strong> claro y oscuro, detección automática del tema del sistema y navegación por teclado en el catálogo.</p>
+      </article>
+      <article class="feature reveal">
+        <span class="feature-emoji" aria-hidden="true">📖</span>
+        <h3>Lector EPUB integrado</h3>
+        <p>Lee tus EPUB dentro de la app mediante <em>streaming</em> local por bloques, sin bloqueos ni consumo excesivo de memoria. Extracción offline de portadas incrustadas en EPUB y PDF, y arrastrar y soltar para importar libros.</p>
+      </article>
+      <article class="feature reveal">
+        <span class="feature-emoji" aria-hidden="true">🔔</span>
+        <h3>Notificaciones y reto anual</h3>
+        <p>Avisos nativos del sistema (macOS, Windows y Linux) para préstamos vencidos y sincronización. Seguimiento de lectura con barras de progreso en cada tarjeta y reto anual con widget en la barra lateral.</p>
+      </article>
+      <article class="feature reveal">
+        <span class="feature-emoji" aria-hidden="true">🚀</span>
+        <h3>Colecciones enormes sin esfuerzo</h3>
+        <p>Cuadrícula visual con paginación configurable (24, 48, 96 o vista completa) para manejar miles de ejemplares sin caídas de rendimiento. Escáner ISBN a 30 FPS con OpenCV y ZXing.</p>
+      </article>
+      <article class="feature reveal">
+        <span class="feature-emoji" aria-hidden="true">🔐</span>
+        <h3>Sincronización cifrada</h3>
+        <p>Credenciales protegidas con AES-256-GCM, sincronización bidireccional automática con Nextcloud/WebDAV al iniciar y rutas portables para migrar entre macOS, Windows y Linux. Exporta tu biblioteca como catálogo web HTML o informe PDF.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section section--alt">
+  <div class="container">
     <div class="section-head reveal"><span class="eyebrow">✨ Características principales</span><h2>Todo lo que necesita tu biblioteca</h2></div>
     <div class="grid grid-3">
       <article class="feature reveal">
@@ -71,14 +110,14 @@ og_image: bibliohouse-banner.webp
           <li><strong>Escáner en Ráfaga:</strong> importa decenas de libros seguidos usando tu cámara web para leer los códigos de barras.</li>
           <li><strong>Gestión de Préstamos:</strong> controla a qué amigos (socios) les prestas tus ejemplares y genera carnets de biblioteca en PDF.</li>
           <li><strong>Usabilidad Avanzada:</strong> soporte para arrastrar y soltar (<em>Drag &amp; Drop</em>) de portadas, navegación rápida por teclado y alertas de interfaz integradas.</li>
-          <li><strong>Multi-idioma y Multiplataforma:</strong> traducido a Español, Inglés, Català, Galego, Euskara y Português. Optimizado para Windows, macOS y Linux (Ubuntu).</li>
+          <li><strong>Multi-idioma y Multiplataforma:</strong> traducido a Español, Inglés, Català, Galego, Euskara y Português. Optimizado para macOS (Apple Silicon e Intel), Windows 10/11 y Linux (Ubuntu, Debian, Fedora, Arch).</li>
         </ul>
       </article>
     </div>
   </div>
 </section>
 
-<section class="section section--alt">
+<section class="section">
   <div class="container">
     <div class="section-head reveal"><span class="eyebrow">Capturas</span><h2>BiblioHouse en acción</h2></div>
 <!--gallery:wide
@@ -92,20 +131,23 @@ bibliohouse-bienvenida.webp | Pantalla de bienvenida
   </div>
 </section>
 
-<section class="section">
+<section class="section section--alt">
   <div class="container">
     <div class="section-head reveal"><span class="eyebrow">🛠️ Tecnologías utilizadas</span><h2>Bajo el capó</h2></div>
     <ul class="tech-list reveal">
-      <li><strong>Lógica Core</strong><span>Java 21</span></li>
-      <li><strong>Interfaz Gráfica</strong><span>JavaFX 21 + FXML</span></li>
-      <li><strong>Gestor de Dependencias</strong><span>Maven</span></li>
-      <li><strong>Persistencia de Datos</strong><span>Gson (Google)</span></li>
-      <li><strong>Generación de Documentos</strong><span>Apache PDFBox</span></li>
+      <li><strong>Lenguaje Core</strong><span>Java 21 (LTS)</span></li>
+      <li><strong>Interfaz Gráfica</strong><span>JavaFX 21.0.5 + FXML + CSS</span></li>
+      <li><strong>Captura y Escáner</strong><span>OpenCV 4.9 + ZXing 3.5</span></li>
+      <li><strong>Persistencia</strong><span>Gson (JSON atómico)</span></li>
+      <li><strong>Documentos y Etiquetas</strong><span>Apache PDFBox 3 + Roboto</span></li>
+      <li><strong>Sincronización WebDAV</strong><span>Sardine</span></li>
+      <li><strong>Pruebas</strong><span>JUnit 5 + Mockito</span></li>
+      <li><strong>Empaquetado</strong><span>Maven + jpackage</span></li>
     </ul>
   </div>
 </section>
 
-<section class="section section--alt">
+<section class="section">
   <div class="container">
     <div class="section-head reveal"><h2>Elige Escritorio o Android</h2></div>
     <div class="grid grid-2">
@@ -125,7 +167,7 @@ bibliohouse-bienvenida.webp | Pantalla de bienvenida
   </div>
 </section>
 
-<section class="section">
+<section class="section" style="padding-top:0">
   <div class="container narrow">
     <div class="callout callout--info reveal">
       <h3>📄 Licencia</h3>

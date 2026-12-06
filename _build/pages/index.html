@@ -1,13 +1,13 @@
 title: Inicio
-description: Centro unificado del ecosistema digital de ferlagod: BiblioHouse, Rocinante, DosisApp, la gama Mis Apps y mis blogs. Software libre, local y privado.
+description: Centro unificado del ecosistema digital de ferlagod, enfermero y desarrollador: BiblioHouse, Rocinante, DosisApp, la gama Mis Apps y Win11-Privacidad. Software libre, local y privado.
 nav: inicio
 ---
-<section class="hero">
+<section class="hero hero--home">
   <div class="container hero-grid">
     <div>
-      <span class="eyebrow">Portfolio · Enfermero y desarrollador</span>
+      <span class="eyebrow">Enfermero · Desarrollador · Lector</span>
       <h1>Hola, soy <span class="accent">ferlagod</span></h1>
-      <p class="lead">Centro unificado de mi ecosistema digital. Este portfolio reúne la totalidad de mis proyectos: desde aplicaciones como Rocinante, BiblioHouse, DosisApp y el ecosistema Mis Apps, hasta mis publicaciones en el blog. Un compendio completo de mi trabajo técnico.</p>
+      <p class="lead">Centro unificado de mi ecosistema digital. Este portfolio reúne la totalidad de mis proyectos: desde aplicaciones como Rocinante, BiblioHouse y DosisApp, hasta la familia Mis Apps y mis publicaciones. Software libre, local y respetuoso con tu privacidad, hecho entre turno y turno.</p>
       <div class="btn-row">
         <a class="btn btn-primary" href="#aplicaciones">Ver mis aplicaciones</a>
         <a class="btn btn-ghost" href="sobre-mi">Conóceme</a>
@@ -20,8 +20,43 @@ nav: inicio
         <li><a href="https://github.com/ferlagod" rel="noopener" target="_blank"><img src="assets/img/icon-github.png" alt="">GitHub</a></li>
       </ul>
     </div>
-    <div class="hero-media">
-      <img src="assets/img/ferlagod-logo.webp" alt="Logotipo de ferlagod: el emblema F rodeado de BiblioHouse, DosisApp, Mis 2FA, Mis Curas, Mis Marcadores, Mis Notas, Mis Podcast y Rocinante" width="480" height="480" fetchpriority="high">
+
+    <div class="orbit" role="navigation" aria-label="Ecosistema de aplicaciones">
+      <a class="orbit-core" href="sobre-mi" aria-label="Sobre mí"><img src="assets/img/icon-512.png" alt="" width="180" height="180" fetchpriority="high"></a>
+      <ul class="orbit-ring" style="--n:10">
+        <li style="--i:0"><a href="bibliohouse" data-label="BiblioHouse"><img src="assets/img/orbit-bibliohouse.webp" alt="BiblioHouse"></a></li>
+        <li style="--i:1"><a href="dosisapp" data-label="DosisApp"><img src="assets/img/orbit-dosisapp.webp" alt="DosisApp"></a></li>
+        <li style="--i:2"><a href="mis-2fa" data-label="Mis 2FA"><img src="assets/img/orbit-mis2fa.webp" alt="Mis 2FA"></a></li>
+        <li style="--i:3"><a href="mis-curas" data-label="Mis Curas"><img src="assets/img/orbit-miscuras.webp" alt="Mis Curas"></a></li>
+        <li style="--i:4"><a href="mis-tareas" data-label="Mis Tareas"><img src="assets/img/orbit-mistareas.webp" alt="Mis Tareas"></a></li>
+        <li style="--i:5"><a href="mis-marcadores" data-label="Mis Marcadores"><img src="assets/img/orbit-mismarcadores.webp" alt="Mis Marcadores"></a></li>
+        <li style="--i:6"><a href="mis-notas" data-label="Mis Notas"><img src="assets/img/orbit-misnotas.webp" alt="Mis Notas"></a></li>
+        <li style="--i:7"><a href="mis-turnos" data-label="Mis Turnos"><img src="assets/img/orbit-misturnos.webp" alt="Mis Turnos Sociosanitarios"></a></li>
+        <li style="--i:8"><a href="mis-podcast" data-label="Mis Podcast"><img src="assets/img/orbit-mispodcast.webp" alt="Mis Podcast"></a></li>
+        <li style="--i:9"><a href="rocinante" data-label="Rocinante"><img src="assets/img/orbit-rocinante.webp" alt="Rocinante"></a></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="vitals" aria-label="Constantes vitales del ecosistema">
+  <div class="container">
+    <div class="monitor reveal">
+      <div class="monitor-head">
+        <span class="monitor-dot" aria-hidden="true"></span>
+        <span>MONITOR · ecosistema ferlagod</span>
+        <span class="monitor-status">estable</span>
+      </div>
+      <svg class="ecg" viewBox="0 0 1200 90" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0 50 H120 l12 -6 l10 6 H190 l8 10 l14 -55 l14 72 l10 -27 H330 l16 -10 l16 10 H520 l12 -6 l10 6 H570 l8 10 l14 -55 l14 72 l10 -27 H710 l16 -10 l16 10 H900 l12 -6 l10 6 H950 l8 10 l14 -55 l14 72 l10 -27 H1090 l16 -10 l16 10 H1200"/>
+      </svg>
+      <dl class="vitals-grid">
+        <div><dt>PROY</dt><dd>12</dd><span>proyectos vivos</span></div>
+        <div><dt>TRK</dt><dd>0</dd><span>rastreadores</span></div>
+        <div><dt>LANG</dt><dd>14</dd><span>idiomas como máximo</span></div>
+        <div><dt>OFFL</dt><dd>100<small>%</small></dd><span>funcionan sin conexión</span></div>
+        <div><dt>CAFÉ</dt><dd>∞</dd><span>tazas por versión</span></div>
+      </dl>
     </div>
   </div>
 </section>
@@ -37,16 +72,16 @@ nav: inicio
       <article class="card app-card is-link reveal" data-accent="bibliohouse">
         <div class="app-card-media"><img src="assets/img/bibliohouse-banner.webp" alt="" loading="lazy"></div>
         <div class="app-card-body">
-          <div class="app-card-title"><img src="assets/img/bibliohouse-logo.webp" alt=""><h3><a class="stretched" href="bibliohouse">BiblioHouse</a></h3></div>
-          <p>Gestor de biblioteca personal moderno desarrollado en JavaFX. Organiza tu colección, gestiona préstamos y visualiza estadísticas de lectura.</p>
+          <div class="app-card-title"><img src="assets/img/bibliohouse-logo.webp" alt=""><h3><a class="stretched" href="bibliohouse">BiblioHouse</a></h3><span class="ver-badge"><!--version:ferlagod/BiblioHouse--></span></div>
+          <p>Gestor de biblioteca personal moderno en Java y JavaFX. Organiza tu colección, gestiona préstamos, lee tus EPUB y visualiza estadísticas de lectura.</p>
           <div class="card-foot"><span class="tag">Escritorio</span><span class="tag">Android</span><span class="tag tag--neutral">GPL v3</span></div>
         </div>
       </article>
       <article class="card app-card is-link reveal" data-accent="rocinante">
         <div class="app-card-media"><img src="assets/img/rocinante-banner.webp" alt="" loading="lazy"></div>
         <div class="app-card-body">
-          <div class="app-card-title"><img src="assets/img/rocinante-logo.webp" alt=""><h3><a class="stretched" href="rocinante">Rocinante</a></h3></div>
-          <p>Cliente nativo para Android de BookWyrm desarrollado en Kotlin y Jetpack Compose. Gestiona estanterías, registra tu progreso, busca libros y conecta con la red federada a través de ActivityPub.</p>
+          <div class="app-card-title"><img src="assets/img/rocinante-logo.webp" alt=""><h3><a class="stretched" href="rocinante">Rocinante</a></h3><span class="ver-badge"><!--version:ferlagod/Rocinante--></span></div>
+          <p>Cliente nativo para Android de BookWyrm en Kotlin y Jetpack Compose. Gestiona estanterías, registra tu progreso, busca libros y conecta con la red federada a través de ActivityPub.</p>
           <div class="card-foot"><span class="tag">Android</span><span class="tag">ActivityPub</span><span class="tag tag--neutral">GPL v3</span></div>
         </div>
       </article>
@@ -68,9 +103,9 @@ nav: inicio
       <div class="reveal">
         <span class="eyebrow">Ecosistema</span>
         <h2>Mis Apps</h2>
-        <p class="lead">Bienvenido a Mis Apps, un ecosistema de aplicaciones nativas para Android diseñadas para hacer tu día a día más fácil, organizado y productivo.</p>
-        <p>Actualmente el catálogo está creciendo, pero ya puedes disfrutar de Mis Curas, Mis Podcast, Mis Notas, Mis 2FA y Mis Marcadores.</p>
-        <div class="btn-row"><a class="btn btn-primary" href="mis-apps">Explorar la gama</a></div>
+        <p class="lead">Una familia de aplicaciones libres para el día a día. Funcionan sin cuenta y sin conexión, y si quieres se sincronizan con <strong>tu propio Nextcloud</strong>.</p>
+        <p class="tagline-big">Tus apps. Tus datos. Tu Nextcloud.</p>
+        <div class="btn-row"><a class="btn btn-primary" href="mis-apps">Explorar la gama</a><a class="btn btn-ghost" href="https://github.com/MisApps-labs" rel="noopener" target="_blank">MisApps-labs en GitHub</a></div>
       </div>
       <div class="reveal ecosystem-banner"><img src="assets/img/misapps-banner.webp" alt="Logotipos de Mis Notas, Mis Podcast y Mis Curas" loading="lazy"></div>
     </div>
@@ -78,8 +113,69 @@ nav: inicio
       <a class="mini-app reveal" href="mis-curas"><img src="assets/img/miscuras-logo.webp" alt="" loading="lazy"><strong>Mis Curas</strong><span>Selección de apósitos para enfermería</span></a>
       <a class="mini-app reveal" href="mis-podcast"><img src="assets/img/mispodcast-logo.webp" alt="" loading="lazy"><strong>Mis Podcast</strong><span>Reproductor de podcasts libre y privado</span></a>
       <a class="mini-app reveal" href="mis-notas"><img src="assets/img/misnotas-logo.webp" alt="" loading="lazy"><strong>Mis Notas</strong><span>Notas en Markdown cifradas con Nextcloud</span></a>
+      <a class="mini-app reveal" href="mis-tareas"><img src="assets/img/mistareas-logo.webp" alt="" loading="lazy"><strong>Mis Tareas</strong><span>Tan sencilla como la lista de la compra</span><em class="new-flag">Nueva</em></a>
       <a class="mini-app reveal" href="mis-2fa"><img src="assets/img/mis2fa-logo.webp" alt="" loading="lazy"><strong>Mis 2FA</strong><span>Códigos de verificación libres y cifrados</span></a>
       <a class="mini-app reveal" href="mis-marcadores"><img src="assets/img/mismarcadores-logo.webp" alt="" loading="lazy"><strong>Mis Marcadores</strong><span>Marcadores del navegador sincronizados</span></a>
+      <a class="mini-app reveal" href="mis-turnos"><img src="assets/img/misturnos-logo.webp" alt="" loading="lazy"><strong>Mis Turnos</strong><span>Cuadrantes para centros sociosanitarios</span><em class="new-flag">Nueva</em></a>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="laboratorio">
+  <div class="container">
+    <div class="grid grid-2 lab-grid">
+      <div>
+        <div class="section-head reveal" style="margin-bottom:1.6rem">
+          <span class="eyebrow">Últimas versiones</span>
+          <h2>Recién salido del horno</h2>
+          <p>Lo último publicado en GitHub, de más reciente a más antiguo.</p>
+        </div>
+<!--releases:8-->
+      </div>
+      <div>
+        <div class="section-head reveal" style="margin-bottom:1.6rem">
+          <span class="eyebrow">Laboratorio</span>
+          <h2>Otros proyectos</h2>
+          <p>Herramientas más pequeñas, nacidas de una necesidad propia.</p>
+        </div>
+        <a class="card lab-card reveal" href="win11-privacidad" data-accent="win11">
+          <span class="lab-icon" aria-hidden="true">⊞</span>
+          <h3>Win11-Privacidad <span class="ver-badge"><!--version:ferlagod/win11-privacidad--></span></h3>
+          <p>Script en PowerShell que quita a Windows 11 la telemetría, los anuncios, la IA y el bloatware de forma conservadora y <strong>reversible</strong>, sin tocar Xbox, la Store ni Enlace Móvil.</p>
+          <div class="card-foot"><span class="tag">PowerShell</span><span class="tag tag--neutral">MIT</span></div>
+        </a>
+        <a class="card lab-card reveal" href="bibliohouse-android" data-accent="bibliohouse" style="margin-top:1rem">
+          <span class="lab-icon" aria-hidden="true">📱</span>
+          <h3>BiblioHouse Android <span class="tag">Próximamente</span></h3>
+          <p>Tu biblioteca en el bolsillo, interoperable con la versión de escritorio vía Nextcloud. Lector integrado, reto anual y 14 idiomas.</p>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--alt">
+  <div class="container split">
+    <div class="terminal reveal" aria-label="Presentación en formato terminal">
+      <div class="terminal-bar"><span></span><span></span><span></span><em>ferlagod@andalucia: ~</em></div>
+<pre><code><span class="p">$</span> whoami
+ferlagod <span class="m"># Fernando Lago</span>
+
+<span class="p">$</span> cat perfil.txt
+rol      = [<span class="s">"enfermero"</span>, <span class="s">"desarrollador"</span>]
+origen   = <span class="s">"Andalucía"</span>
+sistemas = [<span class="s">"Debian"</span>, <span class="s">"openSUSE"</span>]
+lee      = [<span class="s">"Sanderson"</span>, <span class="s">"Gaiman"</span>, <span class="s">"King"</span>]
+escucha  = [<span class="s">"Warcry"</span>, <span class="s">"Saurom"</span>, <span class="s">"Marea"</span>]
+licencia = <span class="s">"libre"</span>
+
+<span class="p">$</span> <span class="cursor">▌</span></code></pre>
+    </div>
+    <div class="reveal">
+      <span class="eyebrow">Quién hay detrás</span>
+      <h2>Entre el hospital y el teclado</h2>
+      <p>Andaluz de pura cepa, enfermero y desarrollador. El trabajo con pacientes me da una perspectiva directa sobre las necesidades reales, y de ahí nacen herramientas como DosisApp o Mis Curas. Fuera del código: lector enfermizo, cervecero, amante del heavy metal y de la naturaleza.</p>
+      <div class="btn-row"><a class="btn btn-primary" href="sobre-mi">Más sobre mí</a></div>
     </div>
   </div>
 </section>
@@ -95,8 +191,8 @@ nav: inicio
       <article class="card is-link reveal">
         <img class="card-icon round" src="assets/img/icon-github.png" alt="" loading="lazy">
         <h3><a class="stretched" href="https://github.com/ferlagod" rel="noopener" target="_blank">GitHub</a></h3>
-        <p><strong>GitHub</strong> es el núcleo técnico de mi portfolio y la plataforma donde alojo mis repositorios. Allí gestiono el código fuente, el seguimiento de incidencias (<em>issues</em>) y las revisiones mediante <em>pull requests</em>.</p>
-        <p>Es el espacio donde construyo y mantengo proyectos como <strong>Rocinante, BiblioHouse y Mis Curas</strong>. Además, funciona como un entorno colaborativo abierto donde cualquier persona puede revisar la documentación técnica, reportar errores o contribuir al desarrollo de las aplicaciones.</p>
+        <p><strong>GitHub</strong> es el núcleo técnico de mi portfolio y la plataforma donde alojo mis repositorios, tanto en mi perfil como en la organización <strong>MisApps-labs</strong>. Allí gestiono el código fuente, el seguimiento de incidencias (<em>issues</em>) y las revisiones mediante <em>pull requests</em>.</p>
+        <p>Es el espacio donde construyo y mantengo proyectos como <strong>Rocinante, BiblioHouse y Mis Curas</strong>, y un entorno colaborativo abierto donde cualquier persona puede revisar la documentación técnica, reportar errores o contribuir.</p>
         <div class="card-foot"><span class="card-more">github.com/ferlagod <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
       </article>
       <article class="card is-link reveal">
@@ -115,11 +211,11 @@ nav: inicio
     <div class="cta reveal">
       <div>
         <h2>¿Hablamos?</h2>
-        <p>Sugerencias, errores o propuestas de colaboración: escríbeme o búscame en el Fediverso.</p>
+        <p>Sugerencias, errores o propuestas de colaboración: escríbeme, búscame en el Fediverso o apoya los proyectos en Liberapay.</p>
       </div>
       <div class="btn-row" style="margin:0">
         <a class="btn btn-ghost" href="mailto:proyectos@oniros.eu">proyectos@oniros.eu</a>
-        <a class="btn btn-outline" href="https://frikiverse.zone/@ferlagod" rel="me noopener" target="_blank">Mastodon</a>
+        <a class="btn btn-outline" href="https://liberapay.com/ferlagod./" rel="noopener" target="_blank">Liberapay</a>
       </div>
     </div>
   </div>

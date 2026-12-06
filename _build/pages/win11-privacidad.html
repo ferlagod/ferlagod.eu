@@ -1,0 +1,104 @@
+title: Win11-Privacidad
+description: Win11-Privacidad, script libre en PowerShell para quitar telemetría, anuncios, IA y bloatware de Windows 11 de forma segura y reversible, respetando Xbox, la Store y Enlace Móvil.
+accent: win11
+nav: laboratorio
+---
+<section class="hero">
+  <div class="container hero-grid">
+    <div>
+      <span class="release-pill">PowerShell · <!--version:ferlagod/win11-privacidad--></span>
+      <h1>Win11-<span class="accent">Privacidad</span></h1>
+      <p class="lead">Script en PowerShell para quitarle a Windows 11 la telemetría, los anuncios y las apps que nadie pidió, <strong>sin romper nada y pudiendo deshacerlo todo</strong>.</p>
+      <p>Lo hice porque sigo necesitando Windows para jugar y para algunos programas, pero no soporto la cantidad de datos que manda a Microsoft ni que me metan Candy Crush en el menú Inicio. Casi todos los «debloaters» tocan demasiado o no tienen marcha atrás. Este intenta ser lo contrario: <strong>conservador, transparente y reversible</strong>.</p>
+      <div class="hero-tags"><span class="tag">Windows 11 24H2 / 25H2</span><span class="tag">PowerShell 5.1</span><span class="tag tag--neutral">MIT</span></div>
+      <div class="btn-row">
+        <a class="btn btn-primary" href="https://github.com/ferlagod/win11-privacidad/releases" rel="noopener" target="_blank">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg>Descargar</a>
+        <a class="btn btn-ghost" href="https://github.com/ferlagod/win11-privacidad" rel="noopener" target="_blank">Código fuente</a>
+      </div>
+    </div>
+    <div class="terminal reveal" aria-label="Menú del script">
+      <div class="terminal-bar"><span></span><span></span><span></span><em>Administrador: Windows PowerShell</em></div>
+<pre><code><span class="p">PS&gt;</span> .\Win11-Privacidad.ps1
+
+  <b>Win11-Privacidad</b>
+  ─────────────────────────────
+  [1] Telemetría
+  [2] Privacidad
+  [3] IA (Copilot, Recall…)
+  [4] Edge
+  [5] Bloatware <span class="m">(tú eliges)</span>
+  [6] OneDrive
+  [7] <b>Recomendado</b> <span class="m">= 1+2+3+4</span>
+  [8] Revertir
+
+  Elige una opción: <span class="cursor">▌</span></code></pre>
+    </div>
+  </div>
+</section>
+
+<section class="section section--alt">
+  <div class="container">
+    <div class="section-head reveal"><span class="eyebrow">Qué hace</span><h2>Menú interactivo, cada bloque por separado</h2></div>
+    <div class="table-wrap reveal"><table>
+      <thead><tr><th scope="col">#</th><th scope="col">Opción</th><th scope="col">Resumen</th></tr></thead>
+      <tbody>
+        <tr><td>1</td><td><strong>Telemetría</strong></td><td>Datos de diagnóstico al mínimo, servicio <code>DiagTrack</code> desactivado, tareas de recopilación (CEIP, Compatibility Appraiser…) desactivadas, informes de errores, telemetría de Office/PowerShell/.NET.</td></tr>
+        <tr><td>2</td><td><strong>Privacidad</strong></td><td>ID de publicidad, experiencias personalizadas, historial de actividad, sugerencias y anuncios en Inicio/Configuración/pantalla de bloqueo, apps que se instalan solas, Bing en la búsqueda, widgets. Ubicación y «Encontrar mi dispositivo» solo si dices que sí.</td></tr>
+        <tr><td>3</td><td><strong>IA</strong></td><td>Copilot, Recall, Click to Do y la IA en la nube de Paint y Bloc de notas.</td></tr>
+        <tr><td>4</td><td><strong>Edge</strong></td><td>Sin telemetría, sin arranque rápido ni procesos en segundo plano, sin barra lateral ni «asistente de compras».</td></tr>
+        <tr><td>5</td><td><strong>Bloatware</strong></td><td>Lista lo que tienes instalado y <strong>tú eliges</strong> qué quitar.</td></tr>
+        <tr><td>6</td><td><strong>OneDrive</strong></td><td>Desinstalación, avisándote antes si tienes carpetas sincronizadas.</td></tr>
+        <tr><td>7</td><td><strong>Recomendado</strong></td><td>1 + 2 + 3 + 4. No borra ninguna app.</td></tr>
+        <tr><td>8</td><td><strong>Revertir</strong></td><td>Deja registro, servicios y tareas exactamente como estaban.</td></tr>
+      </tbody>
+    </table></div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container grid grid-2">
+    <article class="feature reveal">
+      <span class="feature-emoji" aria-hidden="true">🎮</span>
+      <h3>Qué NO toca (a propósito)</h3>
+      <ul>
+        <li><strong>Enlace Móvil / Phone Link</strong> y el portapapeles entre dispositivos.</li>
+        <li><strong>Juegos:</strong> servicios de Xbox, Gaming Services, Xbox Identity Provider y Xbox TCUI.</li>
+        <li>Microsoft Store, winget, Windows Update, Defender, Firewall, SmartScreen.</li>
+        <li>WebView2 (lo usan launchers de juegos y muchos programas).</li>
+        <li>El archivo <code>hosts</code> y el firewall: bloquear dominios de Microsoft rompe actualizaciones, Store e inicio de sesión de Xbox.</li>
+      </ul>
+    </article>
+    <article class="feature reveal">
+      <span class="feature-emoji" aria-hidden="true">🛡️</span>
+      <h3>Cómo se protege</h3>
+      <ul>
+        <li>Crea un <strong>punto de restauración</strong> antes del primer cambio.</li>
+        <li>Exporta a <code>.reg</code> las ramas del registro que va a modificar.</li>
+        <li>Apunta el <strong>valor original</strong> de cada clave, servicio y tarea; la opción 8 lo usa para revertir.</li>
+        <li>Guarda un log de cada sesión.</li>
+        <li>Para borrar apps o desinstalar OneDrive hay que escribir <code>SI</code>.</li>
+      </ul>
+    </article>
+  </div>
+</section>
+
+<section class="section section--alt">
+  <div class="container narrow">
+    <div class="section-head reveal"><span class="eyebrow">Uso</span><h2>En cinco pasos</h2></div>
+    <ol class="steps reveal">
+      <li>Descarga la última versión desde <a href="https://github.com/ferlagod/win11-privacidad/releases" rel="noopener" target="_blank">Releases</a> y descomprímela.</li>
+      <li>(Recomendable) comprueba el hash con <code>Get-FileHash .\Win11-Privacidad.ps1 -Algorithm SHA256</code> y compáralo con el de la release.</li>
+      <li>Doble clic en <code>Ejecutar.cmd</code>: pedirá permisos de administrador.</li>
+      <li>Si no sabes por dónde empezar: opción <strong>7</strong> y luego, si quieres, la <strong>5</strong>.</li>
+      <li>Reinicia.</li>
+    </ol>
+    <div class="callout callout--info reveal">
+      <p>No hay versión <code>irm … | iex</code> y no la va a haber: un script de privacidad no debería enseñar a ejecutar código remoto como administrador sin mirarlo. Es un solo archivo, sin dependencias y sin descargar nada de Internet: léelo antes de ejecutarlo.</p>
+    </div>
+    <div class="callout callout--warn reveal">
+      <p>⚠️ Úsalo bajo tu responsabilidad. Está hecho con cuidado, pero cada equipo es un mundo. Todo lo que cambia está documentado en <a href="https://github.com/ferlagod/win11-privacidad/blob/main/docs/CAMBIOS.md" rel="noopener" target="_blank">docs/CAMBIOS.md</a>. Para deshacer: opción 8, reinstalar apps gratis desde la Store o, si algo va muy mal, <code>rstrui.exe</code> y el punto de restauración «Win11-Privacidad».</p>
+    </div>
+    <p class="center muted">Licencia <a href="https://github.com/ferlagod/win11-privacidad/blob/main/LICENSE" rel="noopener" target="_blank">MIT</a></p>
+  </div>
+</section>

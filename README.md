@@ -49,6 +49,21 @@ captura-2.webp | Otro pie
 
 Tipos: `phones` (verticales), `wide` (horizontales) o vacío.
 
+### Versiones de GitHub
+
+- `<!--version:owner/repo-->` → etiqueta de la última versión publicada (p. ej. `1.4.4`).
+- `<!--releases:8-->` → línea de tiempo con las 8 versiones más recientes de los repos de `RELEASE_REPOS` (en `build.py`).
+
+Los datos se guardan en `_build/data/releases.json`. Para actualizarlos desde la API de GitHub:
+
+```sh
+python3 _build/build.py --releases   # opcional: GITHUB_TOKEN=... para evitar el límite de peticiones
+```
+
+### Buscador (Ctrl/⌘ + K)
+
+El índice del buscador se genera solo a partir del título y la descripción de cada página. Se abre con <kbd>Ctrl</kbd>+<kbd>K</kbd>, <kbd>⌘</kbd>+<kbd>K</kbd>, <kbd>/</kbd> o con la lupa de la cabecera.
+
 ## URLs
 
 Se mantienen **exactamente las mismas URLs** que tenía la web de Google Sites: GitHub Pages sirve `pagina.html` también como `/pagina`. Por ejemplo, `https://www.ferlagod.eu/politica-privacidad-mis-podcast` sigue funcionando tal cual (importante para las fichas de Google Play). Las variantes antiguas (`/inicio`, y las políticas de BiblioHouse y DosisApp sin tilde) redirigen a la página correcta.

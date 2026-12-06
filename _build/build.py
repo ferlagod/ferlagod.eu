@@ -28,11 +28,20 @@ Macro de galería (se expande a botones con visor ampliado):
 
 Los tipos de galería son: phones (capturas verticales), wide (horizontales) o
 vacío (cuadrícula normal).
+
+Versiones de GitHub:  python3 _build/build.py --releases  descarga la última
+versión de cada proyecto (lista RELEASE_REPOS) a _build/data/releases.json.
+En las páginas, <!--releases:6--> pinta la línea de tiempo con las 6 más
+recientes y <!--version:ferlagod/Rocinante--> escribe la versión de un repo.
 """
 import html
 import re
 import unicodedata
 from urllib.parse import quote
+import json
+import os
+import sys
+import urllib.request
 from datetime import date
 from pathlib import Path
 
@@ -46,6 +55,76 @@ ALIASES = {
     "politicas-privacidad-bibliohouse": "políticas-privacidad-bibliohouse",
     "politicas-privacidad-dosisapp": "políticas-privacidad-dosisapp",
 }
+
+
+# Proyectos cuyas versiones se muestran en «Últimas versiones».
+# (nombre, repositorio de GitHub, página de la web, imagen)
+RELEASE_REPOS = [
+    ("Rocinante", "ferlagod/Rocinante", "rocinante", "orbit-rocinante.webp"),
+    ("BiblioHouse", "ferlagod/BiblioHouse", "bibliohouse", "orbit-bibliohouse.webp"),
+    ("Mis Notas", "MisApps-labs/mis_notas", "mis-notas", "orbit-misnotas.webp"),
+    ("Mis Notas Escritorio", "MisApps-labs/mis_notas_desktop", "mis-notas", "orbit-misnotas.webp"),
+    ("Mis Notas · extensiones", "MisApps-labs/mis_notas_extensiones", "mis-notas", "orbit-misnotas.webp"),
+    ("Mis Podcast", "MisApps-labs/MisPodcast", "mis-podcast", "orbit-mispodcast.webp"),
+    ("Mis Marcadores", "MisApps-labs/mis_marcadores", "mis-marcadores", "orbit-mismarcadores.webp"),
+    ("Mis Marcadores · extensiones", "MisApps-labs/mis_marcadores_extensiones", "mis-marcadores", "orbit-mismarcadores.webp"),
+    ("Mis 2FA", "MisApps-labs/mis_2fa", "mis-2fa", "orbit-mis2fa.webp"),
+    ("Mis Tareas", "MisApps-labs/mis_tareas", "mis-tareas", "orbit-mistareas.webp"),
+    ("Mis Curas", "ferlagod/miscuras", "mis-curas", "orbit-miscuras.webp"),
+    ("Win11-Privacidad", "ferlagod/win11-privacidad", "win11-privacidad", "icon-github.png"),
+]
+RELEASES_FILE = BUILD / "data" / "releases.json"
+MESES = ["ene", "feb", "mar", "abr", "may", "jun", "jul", "ago", "sep", "oct", "nov", "dic"]
+
+
+def update_releases():
+    """Descarga de la API pública de GitHub la última versión de cada proyecto."""
+    data = {}
+    headers = {"Accept": "application/vnd.github+json", "User-Agent": "ferlagod-eu-build"}
+    token = os.environ.get("GITHUB_TOKEN")
+    if token:
+        headers["Authorization"] = f"Bearer {token}"
+    for name, repo, *_ in RELEASE_REPOS:
+        req = urllib.request.Request(f"https://api.github.com/repos/{repo}/releases/latest", headers=headers)
+        try:
+            with urllib.request.urlopen(req, timeout=20) as r:
+                j = json.load(r)
+            data[repo] = {"tag": j["tag_name"], "date": j["published_at"][:10], "url": j["html_url"]}
+            print(f"  {name}: {j['tag_name']} ({j['published_at'][:10]})")
+        except Exception as e:  # noqa: BLE001
+            print(f"  {name}: sin datos ({e})")
+    RELEASES_FILE.parent.mkdir(exist_ok=True)
+    RELEASES_FILE.write_text(json.dumps(data, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+
+
+def load_releases():
+    if RELEASES_FILE.exists():
+        return json.loads(RELEASES_FILE.read_text(encoding="utf-8"))
+    return {}
+
+
+def fecha(iso):
+    y, m, d = iso.split("-")
+    return f"{int(d)} {MESES[int(m) - 1]} {y}"
+
+
+def releases_block(rels, limit):
+    rows = []
+    for name, repo, page, img in RELEASE_REPOS:
+        if repo in rels:
+            rows.append((rels[repo]["date"], name, repo, page, img, rels[repo]))
+    rows.sort(reverse=True)
+    out = ['<ol class="timeline">']
+    for d, name, repo, page, img, r in rows[:limit]:
+        tag = html.escape(r["tag"])
+        out.append(
+            f'  <li class="reveal"><time datetime="{d}">{fecha(d)}</time>'
+            f'<img src="assets/img/{img}" alt="" loading="lazy" width="40" height="40">'
+            f'<div><a href="{page}"><strong>{html.escape(name)}</strong></a> '
+            f'<a class="ver" href="{html.escape(r["url"])}" rel="noopener" target="_blank">{tag}</a></div></li>'
+        )
+    out.append("</ol>")
+    return "\n".join(out)
 
 
 def nfc(s):
@@ -78,8 +157,36 @@ def gallery(match):
     return "\n".join(out)
 
 
-def render(layout, slug, meta, body):
+CMDK_GROUPS = [
+    ("Privacidad", lambda slug: "privacidad" in slug),
+    ("Mis Apps", lambda slug: slug.startswith("mis-")),
+    ("BiblioHouse", lambda slug: slug.startswith("bibliohouse")),
+]
+
+
+def cmdk_index(pages):
+    """Índice ligero de páginas para la paleta de búsqueda (Ctrl+K)."""
+    items = []
+    for slug, meta in pages:
+        if slug == "404":
+            continue
+        group = next((g for g, test in CMDK_GROUPS if test(slug)), "Web")
+        items.append({
+            "t": meta.get("title", slug),
+            "d": meta.get("description", "")[:140],
+            "u": "./" if slug == "index" else slug,
+            "g": group,
+        })
+    order = {"Web": 0, "Mis Apps": 1, "BiblioHouse": 2, "Privacidad": 3}
+    items.sort(key=lambda i: (order[i["g"]], i["u"] != "./", i["t"]))
+    return json.dumps(items, ensure_ascii=False).replace("</", "<\\/")
+
+
+def render(layout, slug, meta, body, rels):
     body = re.sub(r"<!--gallery:([^\n]*)\n(.*?)-->", gallery, body, flags=re.S)
+    body = re.sub(r"<!--releases:(\d+)-->", lambda m: releases_block(rels, int(m.group(1))), body)
+    body = re.sub(r"<!--version:([\w./-]+)-->",
+                  lambda m: html.escape(rels.get(m.group(1), {}).get("tag", "")), body)
     title = meta.get("title", "ferlagod.eu")
     full = "ferlagod.eu — Portfolio de Fernando Lago" if slug == "index" else f"{title} · ferlagod.eu"
     canonical = SITE + "/" if slug == "index" else f"{SITE}/{quote(slug)}"
@@ -122,13 +229,19 @@ def redirect_page(target):
 
 
 def main():
+    if "--releases" in sys.argv:
+        print("Actualizando versiones desde GitHub…")
+        update_releases()
+    rels = load_releases()
     layout = (BUILD / "layout.html").read_text(encoding="utf-8")
+    paths = sorted((BUILD / "pages").glob("*.html"))
+    layout = layout.replace("{{cmdk}}", cmdk_index([(nfc(p.stem), parse(p)[0]) for p in paths]))
     urls = []
-    for path in sorted((BUILD / "pages").glob("*.html")):
+    for path in paths:
         slug = nfc(path.stem)
         meta, body = parse(path)
         out = ROOT / f"{slug}.html"
-        out.write_text(render(layout, slug, meta, body), encoding="utf-8")
+        out.write_text(render(layout, slug, meta, body, rels), encoding="utf-8")
         if slug != "404":
             urls.append(SITE + "/" if slug == "index" else f"{SITE}/{quote(slug)}")
         print("✓", out.name)

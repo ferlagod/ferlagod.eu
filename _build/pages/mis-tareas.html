@@ -1,0 +1,111 @@
+title: Mis Tareas
+description: Mis Tareas, listas y recados para Android tan sencillos como la lista de la compra, sincronizados con Nextcloud Tasks (CalDAV) o con archivos Markdown. Software libre GPL v3.
+accent: mistareas
+nav: mis-apps
+og_image: mistareas-logo.webp
+---
+<section class="hero">
+  <div class="container hero-grid">
+    <div>
+      <nav class="breadcrumb" aria-label="Ruta"><a href="mis-apps">Mis Apps</a><span aria-hidden="true">›</span>Mis Tareas</nav>
+      <span class="release-pill">Nueva · <!--version:MisApps-labs/mis_tareas--></span>
+      <h1>Mis Tareas</h1>
+      <p class="lead">Listas y recados para Android: sencilla como una lista de la compra, sincronizada con Nextcloud Tasks o con archivos Markdown en tu propio servidor.</p>
+      <p>Los clientes CalDAV completos (como Tasks.org) son estupendos, pero abruman a quien solo quiere apuntar la compra o cuatro cosas para hoy. Mis Tareas va al grano: <strong>abres una lista, escribes y pulsas Intro</strong>. Sin submenús. Por debajo habla el estándar CalDAV con Nextcloud Tasks o guarda cada lista como un archivo <code>.md</code> legible en cualquier carpeta WebDAV.</p>
+      <div class="hero-tags"><span class="tag">Android 8.0+</span><span class="tag">Nextcloud Tasks</span><span class="tag">CalDAV</span><span class="tag">Markdown</span><span class="tag tag--neutral">GPL v3</span></div>
+      <div class="btn-row">
+        <a class="btn btn-primary" href="https://github.com/MisApps-labs/mis_tareas/releases" rel="noopener" target="_blank">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg>APK Android</a>
+        <a class="btn btn-ghost" href="https://github.com/MisApps-labs/mis_tareas" rel="noopener" target="_blank">Código fuente</a>
+      </div>
+    </div>
+    <div class="hero-media round"><img src="assets/img/mistareas-logo.webp" alt="Logotipo de Mis Tareas" fetchpriority="high"></div>
+  </div>
+</section>
+
+<section class="section section--alt">
+  <div class="container">
+    <div class="section-head reveal"><span class="eyebrow">Entrada inteligente</span><h2>Escribe como hablas</h2>
+      <p>Mis Tareas entiende fechas, horas, importancia, etiquetas y repeticiones en cinco idiomas, y te enseña lo que ha entendido antes de añadirlo (con una ✕ para ignorarlo).</p></div>
+    <div class="grid grid-2">
+      <div class="smart-demo reveal" aria-label="Ejemplo de entrada inteligente">
+        <div class="smart-input"><span class="caret">›</span> Pagar alquiler el viernes !</div>
+        <div class="smart-chips"><span class="chip">📝 Pagar alquiler</span><span class="chip">📅 viernes</span><span class="chip chip--hot">⭐ importante</span></div>
+      </div>
+      <div class="smart-demo reveal" aria-label="Ejemplo de entrada inteligente con recordatorio">
+        <div class="smart-input"><span class="caret">›</span> Llamar a Ana mañana a las 17 #casa</div>
+        <div class="smart-chips"><span class="chip">📝 Llamar a Ana</span><span class="chip">📅 mañana</span><span class="chip">⏰ 17:00</span><span class="chip">#casa</span></div>
+      </div>
+      <div class="smart-demo reveal" aria-label="Ejemplo de tarea que se repite">
+        <div class="smart-input"><span class="caret">›</span> Regar las plantas cada lunes</div>
+        <div class="smart-chips"><span class="chip">📝 Regar las plantas</span><span class="chip">🔁 cada semana · lunes</span></div>
+      </div>
+      <div class="smart-demo reveal" aria-label="Ejemplo de lista de la compra por secciones">
+        <div class="smart-input"><span class="caret">›</span> leche, tomates, lejía</div>
+        <div class="smart-chips"><span class="chip">🥛 Lácteos y huevos</span><span class="chip">🥦 Frutas y verduras</span><span class="chip">🧽 Limpieza</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head reveal"><span class="eyebrow">Características</span><h2>Simple por fuera, completa por dentro</h2></div>
+    <div class="grid grid-3">
+      <article class="feature reveal"><span class="feature-emoji" aria-hidden="true">⚡</span><h3>Entrada rápida</h3><p>Escribe y pulsa Intro; el teclado sigue abierto para la siguiente tarea. Si pegas varias líneas (una receta, una lista de WhatsApp…), se crea una tarea por línea, sin viñetas ni casillas.</p></article>
+      <article class="feature reveal"><span class="feature-emoji" aria-hidden="true">🛒</span><h3>Compra por secciones del súper</h3><p>Los productos se agrupan solos (frutas y verduras, lácteos, bebidas, limpieza…) en el orden habitual de recorrido de la tienda. Si uno cae en la sección equivocada, lo cambias y la app lo <strong>aprende</strong>.</p></article>
+      <article class="feature reveal"><span class="feature-emoji" aria-hidden="true">🌳</span><h3>Subtareas y etiquetas</h3><p>Subtareas sangradas con contador «2/5» y etiquetas con <code>#casa</code> desde la entrada rápida. En CalDAV son <code>RELATED-TO</code> y <code>CATEGORIES</code>; en Markdown, tareas sangradas y <code>#etiquetas</code> de Obsidian.</p></article>
+      <article class="feature reveal"><span class="feature-emoji" aria-hidden="true">🔁</span><h3>Tareas que se repiten</h3><p>Cada día, semana, mes o año, y cualquier regla RRULE creada en otra app («el último viernes de cada mes»). Al completarla pasa sola a la siguiente fecha, con «Deshacer» por si fue sin querer.</p></article>
+      <article class="feature reveal"><span class="feature-emoji" aria-hidden="true">⏰</span><h3>Recordatorios y resumen diario</h3><p>Notificaciones con «Hecha», «10 min» y «Posponer 1 h», que sobreviven a reinicios y cambios de zona horaria. Resumen diario a la hora que elijas con lo de hoy y lo vencido.</p></article>
+      <article class="feature reveal"><span class="feature-emoji" aria-hidden="true">👨‍👩‍👧</span><h3>Listas compartidas</h3><p>En modo Nextcloud Tasks compartes una lista con personas o grupos de tu Nextcloud, con permisos de edición o solo lectura. Lo que tache la otra persona en el súper lo ves enseguida.</p></article>
+      <article class="feature reveal"><span class="feature-emoji" aria-hidden="true">👆</span><h3>Gestos</h3><p>Marcar con un toque (con animación), deslizar para borrar con <strong>Deshacer</strong>, mantener pulsado y arrastrar para reordenar, y «Borrar completadas» de un toque al volver del súper.</p></article>
+      <article class="feature reveal"><span class="feature-emoji" aria-hidden="true">📋</span><h3>Vistas «Hoy» e «Importantes»</h3><p>Las tareas de todas las listas, incluidas las vencidas. Listas con color e icono automático según el nombre (Compra → carrito, Casa → casa…) y búsqueda en todas las listas.</p></article>
+      <article class="feature reveal"><span class="feature-emoji" aria-hidden="true">🎨</span><h3>Diseño de la familia Mis Apps</h3><p>Tipografías Outfit e Inter, naranja del logo como color principal, tema claro, oscuro o AMOLED e icono temático en Android 13+. En español, inglés, francés, alemán e italiano. Sin anuncios, sin rastreadores, sin servicios de Google.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="section section--alt">
+  <div class="container">
+    <div class="section-head reveal"><span class="eyebrow">Sincronización</span><h2>Dos formas, tú eliges</h2>
+      <p>En <strong>Ajustes → Sincronización</strong>. En ambas se usa una contraseña de aplicación, guardada cifrada con el Keystore de Android. Se sincroniza al abrir la app, un par de segundos después de cada cambio, cada ~30 minutos en segundo plano y en cuanto vuelve la conexión.</p></div>
+    <div class="grid grid-2">
+      <article class="feature reveal">
+        <span class="feature-emoji" aria-hidden="true">📅</span>
+        <h3>Nextcloud Tasks (CalDAV)</h3>
+        <p>Cada lista es un calendario de tareas y cada tarea un <code>VTODO</code>. Lo que hagas en el móvil aparece en Nextcloud Tasks, Thunderbird, Recordatorios de Apple o Tasks.org, y al revés.</p>
+        <ul>
+          <li>Basta con la dirección del servidor: encuentra sola los calendarios. Funciona también con Radicale, Baïkal, Fastmail, etc.</li>
+          <li><strong>No se pierde nada de otras apps:</strong> solo modifica las propiedades que gestiona y conserva el resto intacto.</li>
+          <li>Autenticación Basic y Digest. Eficiente con CTag, <code>sync-collection</code> (RFC 6578) y ETags.</li>
+          <li>Los borrados usan <code>If-Match</code>: si otro dispositivo cambió la tarea, no se borra.</li>
+        </ul>
+      </article>
+      <article class="feature reveal">
+        <span class="feature-emoji" aria-hidden="true">📝</span>
+        <h3>Archivos Markdown (WebDAV)</h3>
+        <p>Cada lista es un archivo de texto en una carpeta (por defecto <code>MisTareas</code>) de cualquier servidor WebDAV, en el formato del plugin <strong>Tasks de Obsidian</strong>:</p>
+<pre class="code-block"><code><span class="c">---
+color: green
+---</span>
+<span class="h"># Compra</span>
+
+- [ ] Leche ⏫ 📅 2026-11-10 ⏰ 2026-11-10 09:00
+    Sin lactosa
+- [ ] Pan
+- [x] Huevos ✅ 2026-11-09</code></pre>
+        <p>Si un archivo cambió en el servidor y en el móvil, se fusionan <strong>tarea a tarea</strong>, sin sobrescribir nunca una versión que no se haya visto.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container narrow">
+    <div class="cta reveal">
+      <div><h2>Descarga Mis Tareas</h2><p>APK para Android desde las versiones publicadas en GitHub.</p></div>
+      <div class="btn-row" style="margin:0"><a class="btn btn-ghost" href="https://github.com/MisApps-labs/mis_tareas/releases" rel="noopener" target="_blank">APK Android</a></div>
+    </div>
+    <p class="center muted" style="margin-top:1.5rem">Licencia <a href="https://github.com/MisApps-labs/mis_tareas/blob/main/LICENSE" rel="noopener" target="_blank">GPL-3.0-or-later</a> · © 2026 ferlagod · <a href="politicas-de-privacidad-mis-tareas">Política de privacidad</a></p>
+  </div>
+</section>
