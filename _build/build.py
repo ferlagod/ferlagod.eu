@@ -69,7 +69,6 @@ RELEASE_REPOS = [
     ("Mis Marcadores", "MisApps-labs/mis_marcadores", "mis-marcadores", "orbit-mismarcadores.webp"),
     ("Mis Marcadores · extensiones", "MisApps-labs/mis_marcadores_extensiones", "mis-marcadores", "orbit-mismarcadores.webp"),
     ("Mis 2FA", "MisApps-labs/mis_2fa", "mis-2fa", "orbit-mis2fa.webp"),
-    ("Mis Tareas", "MisApps-labs/mis_tareas", "mis-tareas", "orbit-mistareas.webp"),
     ("Mis Curas", "ferlagod/miscuras", "mis-curas", "orbit-miscuras.webp"),
     ("Win11-Privacidad", "ferlagod/win11-privacidad", "win11-privacidad", "icon-github.png"),
 ]

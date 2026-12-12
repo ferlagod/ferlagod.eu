@@ -434,7 +434,6 @@ a.card:hover .card-more svg, .card.is-link:hover .card-more svg { translate: 4px
 /* ==========================================================================
    Toque propio: órbita, monitor, terminal, línea de tiempo, paleta Ctrl+K
    ========================================================================== */
-[data-accent="mistareas"]  { --accent: #e0711f; }
 [data-accent="misturnos"]  { --accent: #b0643c; }
 [data-accent="win11"]      { --accent: #0b6bcb; }
 :root[data-theme="dark"] [data-accent="misturnos"] { --accent: #d98b61; }
@@ -527,14 +526,6 @@ h3 .ver-badge { margin-left: .4rem; vertical-align: middle; }
 .code-block code { background: none; border: 0; padding: 0; color: inherit; }
 .code-block .c { color: #6f7f96; }
 .code-block .h { color: #8fd3ff; font-weight: 700; }
-
-/* --- Demo de entrada inteligente (Mis Tareas) --- */
-.smart-demo { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 1.1rem 1.2rem; box-shadow: var(--shadow); }
-.smart-input { font-family: var(--font-mono); font-size: .98rem; padding: .7rem .9rem; border-radius: 10px; background: var(--surface-2); border: 1.5px solid color-mix(in srgb, var(--accent) 45%, var(--border)); }
-.smart-input .caret { color: var(--accent); font-weight: 800; margin-right: .3rem; }
-.smart-chips { display: flex; flex-wrap: wrap; gap: .4rem; margin-top: .8rem; }
-.chip { font-size: .85rem; font-weight: 600; padding: .25rem .65rem; border-radius: 8px; background: var(--accent-soft); color: var(--text); }
-.chip--hot { background: color-mix(in srgb, #d6336c 18%, transparent); }
 
 /* --- Tarjetas de sistema operativo --- */
 .os-card { text-align: center; align-items: center; }
