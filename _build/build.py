@@ -41,6 +41,7 @@ from urllib.parse import quote
 import json
 import os
 import sys
+import urllib.error
 import urllib.request
 from datetime import date
 from pathlib import Path
@@ -69,7 +70,9 @@ RELEASE_REPOS = [
     ("Mis Marcadores", "MisApps-labs/mis_marcadores", "mis-marcadores", "orbit-mismarcadores.webp"),
     ("Mis Marcadores · extensiones", "MisApps-labs/mis_marcadores_extensiones", "mis-marcadores", "orbit-mismarcadores.webp"),
     ("Mis 2FA", "MisApps-labs/mis_2fa", "mis-2fa", "orbit-mis2fa.webp"),
+    ("Mis Tareas", "MisApps-labs/Mis_Tareas", "mis-tareas", "orbit-mistareas.webp"),
     ("Mis Curas", "ferlagod/miscuras", "mis-curas", "orbit-miscuras.webp"),
+    ("Musika", "ferlagod/Musika", "musika", "orbit-musika.png"),
     ("Win11-Privacidad", "ferlagod/win11-privacidad", "win11-privacidad", "icon-github.png"),
 ]
 RELEASES_FILE = BUILD / "data" / "releases.json"
@@ -84,10 +87,18 @@ def update_releases():
     if token:
         headers["Authorization"] = f"Bearer {token}"
     for name, repo, *_ in RELEASE_REPOS:
-        req = urllib.request.Request(f"https://api.github.com/repos/{repo}/releases/latest", headers=headers)
         try:
-            with urllib.request.urlopen(req, timeout=20) as r:
-                j = json.load(r)
+            try:
+                req = urllib.request.Request(f"https://api.github.com/repos/{repo}/releases/latest", headers=headers)
+                with urllib.request.urlopen(req, timeout=20) as r:
+                    j = json.load(r)
+            except urllib.error.HTTPError as e:
+                # Sin versión estable (solo pre-releases): se usa la más reciente.
+                if e.code != 404:
+                    raise
+                req = urllib.request.Request(f"https://api.github.com/repos/{repo}/releases?per_page=1", headers=headers)
+                with urllib.request.urlopen(req, timeout=20) as r:
+                    j = json.load(r)[0]
             data[repo] = {"tag": j["tag_name"], "date": j["published_at"][:10], "url": j["html_url"]}
             print(f"  {name}: {j['tag_name']} ({j['published_at'][:10]})")
         except Exception as e:  # noqa: BLE001
