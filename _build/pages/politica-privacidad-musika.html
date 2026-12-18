@@ -1,0 +1,69 @@
+title: Política de privacidad de Musika
+description: Política de privacidad de Musika: sin cuentas, sin anuncios y sin rastreadores. Tu música y tu historial se quedan en tu móvil; solo se consultan servicios públicos cuando usas funciones online.
+accent: musika
+nav: laboratorio
+---
+<section class="section">
+  <div class="container prose">
+    <nav class="breadcrumb" aria-label="Ruta"><a href="musika">Musika</a><span aria-hidden="true">›</span>Política de privacidad</nav>
+    <h1>Política de privacidad de Musika</h1>
+    <p class="updated">🗓️ Última actualización: 18 de diciembre de 2026</p>
+
+    <p><strong>Musika</strong> (en adelante, «la aplicación») es un reproductor de música local para Android, libre y de código abierto, desarrollado por Fernando Lago Dávila (ferlagod). Esta política explica qué datos maneja la aplicación, dónde se guardan y cuándo se conecta a Internet.</p>
+    <div class="callout callout--info"><p><strong>Musika no recopila ningún dato personal.</strong> No tiene cuentas, anuncios, analíticas ni rastreadores, y el desarrollador no opera ningún servidor: no recibe tu música, tus escuchas ni tus ajustes.</p></div>
+
+    <h2>1. Información que NO recopilamos</h2>
+    <ul>
+      <li><strong>Sin analíticas ni rastreadores:</strong> la aplicación no incluye SDKs de seguimiento, telemetría, informes de errores automáticos ni herramientas como Google Analytics o Firebase.</li>
+      <li><strong>Sin publicidad:</strong> no hay anuncios ni identificadores publicitarios.</li>
+      <li><strong>Sin cuentas:</strong> no necesitas registrarte ni iniciar sesión en ningún servicio para usar la aplicación.</li>
+    </ul>
+
+    <h2>2. Datos que se guardan solo en tu dispositivo</h2>
+    <p>Toda tu actividad se guarda de forma local en el almacenamiento interno de la aplicación (base de datos Room y DataStore):</p>
+    <ul>
+      <li><strong>Biblioteca:</strong> el índice de tus canciones, álbumes, artistas, géneros y carpetas, leído de los archivos de música de tu móvil.</li>
+      <li><strong>Colas, listas y favoritas:</strong> tus colas de reproducción con su posición, tus listas propias y tus canciones favoritas.</li>
+      <li><strong>Historial de escuchas:</strong> qué escuchas y cuándo, que se usa para las listas inteligentes, la tarjeta «Tu resumen», la sección «Redescubre» y las recomendaciones.</li>
+      <li><strong>Ajustes:</strong> tema, ecualizador y sus perfiles por salida de audio, búsquedas recientes, carpetas excluidas, desfases de letras y, si la introduces, tu clave de la API de Last.fm.</li>
+    </ul>
+    <p>Puedes exportar todos estos datos a un archivo JSON desde <strong>Ajustes → Copia de seguridad</strong>. Ese archivo se guarda donde tú elijas y solo sale del móvil si tú lo compartes.</p>
+    <p>La aplicación permite la copia de seguridad del sistema de Android. Si la tienes activada en tu móvil, Android puede incluir los datos de la aplicación en la copia de seguridad de tu cuenta, igual que con el resto de tus apps. Esa copia la gestiona Android, no Musika.</p>
+
+    <h2>3. Cuándo se conecta a Internet</h2>
+    <p>Reproducir tu música, organizarla, ecualizarla o editar sus etiquetas funciona <strong>sin conexión</strong>. La aplicación solo se conecta a servicios públicos de terceros cuando usas una función online, y les envía únicamente lo imprescindible para la consulta: nunca tu historial completo, tu biblioteca entera ni ningún identificador tuyo o de tu dispositivo.</p>
+    <ul>
+      <li><strong>Completar información y carátulas</strong> (lo inicias tú desde los ajustes o desde el editor de etiquetas): envía el título, el artista y el álbum de las canciones a las que les faltan datos a <a href="https://musicbrainz.org/" rel="noopener" target="_blank">MusicBrainz</a>, <a href="https://coverartarchive.org/" rel="noopener" target="_blank">Cover Art Archive</a> y la búsqueda de iTunes de Apple.</li>
+      <li><strong>Letras</strong> (cuando las buscas para una canción o las descargas en bloque desde los ajustes): envía el título, el artista, el álbum y la duración de la canción a <a href="https://lrclib.net/" rel="noopener" target="_blank">LRCLIB</a>.</li>
+      <li><strong>Descubrir</strong> (al abrir esa sección): para calcular recomendaciones, envía nombres de artistas y géneros que escuchas o tienes en favoritas a <a href="https://listenbrainz.org/" rel="noopener" target="_blank">ListenBrainz</a> y MusicBrainz y, si has introducido tu propia clave, a <a href="https://www.last.fm/" rel="noopener" target="_blank">Last.fm</a>. Para mostrar canciones, escucharlas sin descargar o descargarlas, consulta YouTube Music de Google mediante la biblioteca libre NewPipeExtractor, sin iniciar sesión.</li>
+      <li><strong>Imágenes:</strong> las carátulas y miniaturas de esos servicios se descargan directamente de sus servidores.</li>
+    </ul>
+    <p>Como en cualquier conexión a Internet, estos servicios reciben la dirección IP de tu conexión y una cabecera que identifica a la aplicación («Musika» y su versión). Cada uno trata esos datos según su propia política de privacidad. Todas las conexiones se hacen por <code>HTTPS</code>.</p>
+    <p>Si no usas estas funciones, la aplicación no se conecta a ninguno de estos servicios.</p>
+
+    <h2>4. Descargas</h2>
+    <p>Las canciones que descargas desde «Descubrir» se obtienen de YouTube y se guardan en tu dispositivo. La aplicación te avisa antes de la primera descarga de que puede ir contra las condiciones de uso de YouTube y los derechos de autor: úsalo solo con música que tengas derecho a guardar y para tu uso personal.</p>
+
+    <h2>5. Permisos de la aplicación</h2>
+    <ul>
+      <li><strong>Acceso a música (<code>READ_MEDIA_AUDIO</code>, o almacenamiento en Android 12 y anteriores):</strong> para leer tus archivos de música, editar sus etiquetas y guardar letras y carátulas.</li>
+      <li><strong>Gestión de multimedia (<code>MANAGE_MEDIA</code>):</strong> para enviar a la papelera, cuando tú lo pides, archivos dañados o canciones marcadas con «No me gusta».</li>
+      <li><strong>Internet y estado de la red (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>):</strong> para las funciones online descritas arriba, y para esperar a tener conexión antes de lanzarlas.</li>
+      <li><strong>Servicio en primer plano, bloqueo de suspensión y notificaciones:</strong> para seguir reproduciendo con la pantalla apagada, mostrar los controles en la notificación e informar del progreso de las tareas largas (letras, carátulas y descargas).</li>
+    </ul>
+    <p>Android Auto, los widgets y los accesos directos usan los datos locales de la aplicación y no envían nada a ningún servidor.</p>
+
+    <h2>6. Borrar tus datos</h2>
+    <p>Puedes borrar todos los datos de la aplicación desde <strong>Ajustes de Android → Aplicaciones → Musika → Almacenamiento → Borrar datos</strong>, o desinstalándola. Tus archivos de música no se borran, porque son tuyos y viven fuera de la aplicación.</p>
+
+    <h2>7. Menores</h2>
+    <p>La aplicación no está dirigida específicamente a menores y, como no recopila datos personales, no recopila datos de menores.</p>
+
+    <h2>8. Cambios en esta política</h2>
+    <p>Si la aplicación cambia su forma de tratar los datos, esta página se actualizará y se modificará la fecha de arriba. Los cambios importantes también se indicarán en las notas de la versión correspondiente.</p>
+
+    <h2>9. Contacto</h2>
+    <p>Si tienes cualquier duda sobre esta política, puedes abrir una incidencia en el <a href="https://github.com/ferlagod/Musika" rel="noopener" target="_blank">repositorio de Musika</a> o escribir a <a href="mailto:proyectos@oniros.eu">proyectos@oniros.eu</a>.</p>
+    <p>El código de Musika es público y cualquiera puede comprobar lo que se describe aquí. Musika es software libre bajo la <a href="https://github.com/ferlagod/Musika/blob/main/LICENSE" rel="noopener" target="_blank">Licencia Pública General de GNU, versión 3</a> o posterior.</p>
+  </div>
+</section>
