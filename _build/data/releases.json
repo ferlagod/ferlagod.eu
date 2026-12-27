@@ -25,9 +25,9 @@
   "url": "https://github.com/MisApps-labs/mis_notas_extensiones/releases/tag/v1.1.1"
  },
  "MisApps-labs/MisPodcast": {
-  "tag": "1.0.8",
-  "date": "2026-12-22",
-  "url": "https://github.com/MisApps-labs/MisPodcast/releases/tag/1.0.8"
+  "tag": "1.0.9",
+  "date": "2026-12-26",
+  "url": "https://github.com/MisApps-labs/MisPodcast/releases/tag/1.0.9"
  },
  "MisApps-labs/mis_marcadores": {
   "tag": "1.0.2",
@@ -40,19 +40,24 @@
   "url": "https://github.com/MisApps-labs/mis_marcadores_extensiones/releases/tag/1.1.3"
  },
  "MisApps-labs/mis_2fa": {
-  "tag": "1.0.1",
-  "date": "2026-12-10",
-  "url": "https://github.com/MisApps-labs/mis_2fa/releases/tag/1.0.1"
+  "tag": "1.0.2",
+  "date": "2026-12-23",
+  "url": "https://github.com/MisApps-labs/mis_2fa/releases/tag/1.0.2"
  },
  "MisApps-labs/Mis_Tareas": {
   "tag": "1.0.2",
   "date": "2026-12-18",
   "url": "https://github.com/MisApps-labs/Mis_Tareas/releases/tag/1.0.2"
  },
+ "MisApps-labs/mis_libros": {
+  "tag": "0.0.2",
+  "date": "2026-12-26",
+  "url": "https://github.com/MisApps-labs/mis_libros/releases/tag/0.0.2"
+ },
  "ferlagod/miscuras": {
-  "tag": "1.1.1",
-  "date": "2026-11-11",
-  "url": "https://github.com/ferlagod/miscuras/releases/tag/1.1.1"
+  "tag": "1.1.2",
+  "date": "2026-12-27",
+  "url": "https://github.com/ferlagod/miscuras/releases/tag/1.1.2"
  },
  "ferlagod/Musika": {
   "tag": "1.0.3",

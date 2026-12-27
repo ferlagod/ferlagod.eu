@@ -1,5 +1,5 @@
 title: Política de privacidad de Mis Curas
-description: Política de privacidad de Mis Curas: procesamiento local, sin rastreadores. Detalle del uso de cámara, Formspree y el asistente educativo con Google Gemini.
+description: Política de privacidad de Mis Curas: datos en tu dispositivo y sin rastreadores. Detalle de la sincronización cifrada opcional, la cámara, Formspree y la explicación con Google Gemini.
 accent: miscuras
 nav: mis-apps
 ---
@@ -7,45 +7,61 @@ nav: mis-apps
   <div class="container prose">
     <nav class="breadcrumb" aria-label="Ruta"><a href="mis-curas">Mis Curas</a><span aria-hidden="true">›</span>Política de privacidad</nav>
     <h1>Política de privacidad: Mis Curas</h1>
-    <p class="updated">🗓️ Última actualización: 19 de junio de 2026</p>
+    <p class="updated">🗓️ Última actualización: 27 de diciembre de 2026</p>
 
-    <p>La aplicación <strong>«Mis Curas»</strong> es una herramienta de apoyo a la toma de decisiones dirigida exclusivamente a profesionales de enfermería. El diseño de este software prioriza de forma absoluta la privacidad, procesando la información de evaluación localmente y limitando las comunicaciones externas a funciones técnicas específicas debidamente declaradas.</p>
+    <p>La aplicación <strong>«Mis Curas»</strong> es una herramienta de apoyo a la toma de decisiones dirigida exclusivamente a profesionales de enfermería. El diseño de este software prioriza de forma absoluta la privacidad, procesando la información de evaluación localmente y limitando las comunicaciones externas a las funciones opcionales que se describen en esta página.</p>
 
     <h2>1. Recopilación y almacenamiento de datos</h2>
     <ul>
       <li><strong>Datos locales:</strong> la aplicación funciona mediante una base de datos local que se inicializa de forma autónoma con archivos predefinidos. No requiere conexión a servidores externos para realizar las consultas clínicas o consultar el catálogo de productos.</li>
       <li><strong>Preferencias:</strong> los ajustes de la interfaz, como el idioma y el tema visual, se guardan exclusivamente en el almacenamiento local del dispositivo mediante mecanismos nativos del sistema operativo.</li>
-      <li><strong>Uso de la cámara (Regla Virtual y Fotografía Clínica):</strong> la aplicación solicita el permiso de cámara para la medición de heridas mediante realidad aumentada y para la captura fotográfica opcional del estado de la lesión. Tanto el flujo de vídeo efímero de la medición como las fotografías capturadas para el seguimiento evolutivo se procesan y almacenan exclusivamente en el directorio privado del dispositivo. No se transmite ninguna imagen a servidores externos ni a servicios en la nube, garantizando una privacidad clínica total.</li>
+      <li><strong>Uso de la cámara (Regla Virtual y Fotografía Clínica):</strong> la aplicación solicita el permiso de cámara para la medición de heridas mediante realidad aumentada y para la captura fotográfica opcional del estado de la lesión. Tanto el flujo de vídeo efímero de la medición como las fotografías capturadas para el seguimiento evolutivo se procesan en el dispositivo, y las fotografías se almacenan en el directorio privado de la aplicación. Ninguna imagen sale del dispositivo salvo que actives la sincronización (apartado 2), exportes una copia de seguridad o compartas un informe.</li>
       <li><strong>Formulario de sugerencias:</strong> la aplicación incluye un formulario opcional para proponer la adición de nuevos productos. La información introducida se transmite a través del proveedor de servicios externo Formspree, encargado de procesar la petición y redirigirla a <a href="mailto:proyectos@oniros.eu">proyectos@oniros.eu</a>. Formspree puede recopilar metadatos técnicos (como la dirección IP) estrictamente por motivos de seguridad y prevención de spam. El uso de esta función está sujeto a la política de privacidad de Formspree.</li>
-      <li><strong>Asistente Educativo IA:</strong> la aplicación incorpora una función opcional de asistencia teórica interactiva que se conecta con la API de Google Gemini. Al solicitar una aclaración, el sistema envía únicamente datos técnicos genéricos y despersonalizados extraídos de la base de datos local (fase del lecho de la herida, estado del exudado y directriz teórica de curas). Bajo ninguna circunstancia se capturan, transmiten o almacenan nombres, datos de salud, historias clínicas ni imágenes reales de pacientes. La consulta viaja de forma cifrada y segura hacia los servicios de Google AI.</li>
-      <li><strong>Privacidad del paciente e Historial evolutivo:</strong> el código de la aplicación ha sido diseñado priorizando la seguridad y la confidencialidad. Toda la información introducida, incluyendo perfiles de pacientes, características de las evaluaciones, productos seleccionados y fotografías clínicas, se guarda y persiste de forma estrictamente local en una base de datos interna del dispositivo del profesional (SQLite/Room). Estos datos sensibles jamás abandonan el dispositivo, no se sincronizan con la nube ni se comparten con terceros. El profesional sanitario es el único responsable de aplicar medidas de seguridad físicas y lógicas en su propio dispositivo para proteger dicha información.</li>
+      <li><strong>Explicación con IA (Asistente Educativo):</strong> función opcional que se conecta con la API de Google Gemini. Solo se genera si la pides. En ese momento se envían los datos clínicos de la valoración: etiología, lecho, exudado, bordes y piel perilesional, infección y germen, dolor, tamaño, cavitaciones, localización y tratamiento recomendado. <strong>No se envían</strong> el nombre, la habitación ni las alergias del paciente, ni las fotografías ni las notas. La consulta viaja cifrada hacia los servicios de Google, que la tratan según su propia política de privacidad.</li>
+      <li><strong>Privacidad del paciente e historial evolutivo:</strong> los perfiles de pacientes, las evaluaciones, las notas y los productos seleccionados se guardan en una base de datos cifrada en el dispositivo del profesional, y las fotografías, en el almacenamiento privado de la aplicación. El desarrollador no tiene acceso a ellos. Por defecto no salen del dispositivo; solo lo hacen si tú activas la sincronización, pides la explicación con IA (con los datos indicados arriba), exportas una copia o compartes un informe. Estos datos están excluidos de la copia de seguridad automática de Google.</li>
+      <li><strong>Bloqueo de la aplicación:</strong> opcional, con la huella, la cara o el PIN del teléfono. La verificación la hace Android: la aplicación nunca accede a tus datos biométricos. El profesional es responsable de proteger el acceso a su propio dispositivo.</li>
+      <li><strong>Recordatorio diario:</strong> opcional. El aviso se genera en el propio dispositivo e indica solo cuántas curas hay pendientes, sin datos de pacientes.</li>
     </ul>
 
-    <h2>2. Permisos, telemetría y servicios de terceros</h2>
+    <h2>2. Sincronización opcional con Nextcloud o WebDAV</h2>
+    <p>Está <strong>desactivada por defecto</strong>. Si la activas, la aplicación se conecta directamente al servidor que tú indicas, siempre por HTTPS. El desarrollador no opera ese servidor ni tiene acceso a él.</p>
     <ul>
-      <li><strong>Permiso de Cámara:</strong> utilizado de forma restrictiva, aislado de la red y sin acceso a la memoria de almacenamiento. Solo se activa a petición del usuario para cálculos matemáticos locales.</li>
+      <li><strong>Qué se sincroniza:</strong> pacientes, heridas, evaluaciones, notas y fotografías.</li>
+      <li><strong>Cifrado de extremo a extremo:</strong> todo se cifra en el dispositivo con AES-256-GCM antes de subirse, con una clave derivada de tu contraseña de cifrado (PBKDF2, 600.000 iteraciones). Quien administre el servidor puede ver cuántos archivos hay, su tamaño y cuándo cambian, pero no su contenido.</li>
+      <li><strong>Credenciales:</strong> la dirección del servidor, el usuario, la contraseña de acceso y la clave de cifrado se guardan en la base de datos cifrada del dispositivo. Si inicias sesión en Nextcloud desde el navegador, la aplicación recibe una contraseña propia y revocable, y no ve la tuya.</li>
+      <li><strong>Contraseña de cifrado:</strong> si la pierdes, nadie puede recuperar los datos del servidor, tampoco el desarrollador.</li>
+      <li><strong>Cuándo:</strong> al abrir la aplicación, después de cada cambio y aproximadamente cada hora si hay conexión.</li>
+    </ul>
+    <div class="callout callout--warn"><p>Son datos de salud. Antes de activar la sincronización, comprueba que tu centro permite guardarlos en ese servidor.</p></div>
+
+    <h2>3. Permisos, telemetría y servicios de terceros</h2>
+    <ul>
+      <li><strong>Permiso de Cámara:</strong> solo se activa a petición del usuario, para medir heridas y para fotografiarlas.</li>
+      <li><strong>Permiso de notificaciones:</strong> para el recordatorio diario de curas, si lo activas.</li>
       <li><strong>Carencia de rastreadores:</strong> no se integra ningún tipo de SDK de terceros para publicidad, rastreo de uso (trackers), herramientas de analítica comercial o recolección automatizada de errores. La privacidad es total y el código es auditable.</li>
       <li><strong>Uso de red:</strong> el permiso de acceso a Internet del dispositivo se utiliza de forma restrictiva y exclusiva para:
         <ul>
           <li>Renderizar determinados recursos gráficos de la interfaz.</li>
           <li>La transmisión unidireccional del formulario de sugerencias (Formspree).</li>
-          <li>La comunicación directa y cifrada con la API de Google Gemini para la generación de las explicaciones de texto del Asistente Educativo.</li>
+          <li>La comunicación directa y cifrada con la API de Google Gemini, solo cuando pides una explicación.</li>
+          <li>La sincronización con tu servidor Nextcloud o WebDAV, solo si la activas.</li>
         </ul>
       </li>
     </ul>
 
-    <h2>3. Eliminación de datos</h2>
-    <p>La eliminación total de los datos de configuración locales o contadores de la aplicación se efectúa de forma inmediata e irreversible al ejecutar cualquiera de las siguientes acciones en el dispositivo:</p>
+    <h2>4. Eliminación de datos</h2>
+    <p>La eliminación total de los datos guardados en el dispositivo se efectúa de forma inmediata e irreversible al ejecutar cualquiera de las siguientes acciones en el dispositivo:</p>
     <ul>
       <li>Desinstalar la aplicación del sistema.</li>
       <li>Borrar la caché y los datos de la aplicación directamente desde los ajustes del sistema operativo Android.</li>
     </ul>
+    <p>Si usabas la sincronización, los datos cifrados siguen en tu servidor: borra allí la carpeta de Mis Curas (<code>MisCuras</code> en Nextcloud) y revoca la contraseña de aplicación desde <strong>Ajustes personales → Seguridad</strong>. Desconectar un dispositivo borra de él las credenciales, pero conserva los datos en ambos sitios. Las copias de seguridad e informes que hayas exportado debes borrarlos donde los guardaste.</p>
 
-    <h2>4. Responsabilidad clínica y limitaciones de la IA</h2>
+    <h2>5. Responsabilidad clínica y limitaciones de la IA</h2>
     <p>La aplicación es un recurso puramente consultivo e informativo basado en las directrices de la GNEAUPP y el marco teórico TIME.</p>
-    <div class="callout callout--warn"><p>Las sugerencias automatizadas de la base de datos y las explicaciones redactadas por el Asistente Educativo IA tienen un propósito exclusivamente formativo y pedagógico. No sustituyen el juicio clínico profesional, no valoran casos reales, no prescriben tratamientos específicos y no constituyen en ningún caso un diagnóstico médico o de enfermería. El profesional sanitario a cargo es el único responsable de validar la idoneidad del protocolo antes de su aplicación real.</p></div>
+    <div class="callout callout--warn"><p>Las sugerencias automatizadas de la base de datos y las explicaciones redactadas por el Asistente Educativo IA tienen un propósito exclusivamente formativo y pedagógico. No sustituyen el juicio clínico profesional, no prescriben tratamientos específicos y no constituyen en ningún caso un diagnóstico médico o de enfermería. El profesional sanitario a cargo es el único responsable de validar la idoneidad del protocolo antes de su aplicación real.</p></div>
 
-    <h2>5. Contacto y transparencia</h2>
+    <h2>6. Contacto y transparencia</h2>
     <p>Para cualquier consulta técnica relacionada con esta política de privacidad, el tratamiento de datos o el funcionamiento del código abierto, es posible utilizar los siguientes canales oficiales:</p>
     <ul>
       <li><strong>Desarrollador:</strong> <a href="sobre-mi">ferlagod</a></li>

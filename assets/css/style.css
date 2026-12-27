@@ -435,9 +435,11 @@ a.card:hover .card-more svg, .card.is-link:hover .card-more svg { translate: 4px
    Toque propio: órbita, monitor, terminal, línea de tiempo, paleta Ctrl+K
    ========================================================================== */
 [data-accent="mistareas"]  { --accent: #e0711f; }
+[data-accent="mislibros"]  { --accent: #9a4a63; }
 [data-accent="misturnos"]  { --accent: #b0643c; }
 [data-accent="musika"]     { --accent: #5f8a45; }
 [data-accent="win11"]      { --accent: #0b6bcb; }
+:root[data-theme="dark"] [data-accent="mislibros"] { --accent: #e59ab2; }
 :root[data-theme="dark"] [data-accent="misturnos"] { --accent: #d98b61; }
 :root[data-theme="dark"] [data-accent="win11"] { --accent: #4ea1f3; }
 :root[data-theme="dark"] [data-accent="musika"] { --accent: #9cc27f; }

@@ -1,5 +1,5 @@
 title: Mis Curas
-description: Mis Curas, app libre para Android que ayuda a profesionales de enfermería a seleccionar apósitos según directrices GNEAUPP y el catálogo del SAS. 100% offline.
+description: Mis Curas, app libre para Android que ayuda a profesionales de enfermería a seleccionar apósitos según directrices GNEAUPP y el catálogo del SAS. Con agenda de curas y sincronización cifrada opcional.
 accent: miscuras
 nav: mis-apps
 og_image: miscuras-banner.webp
@@ -42,7 +42,13 @@ miscuras-3.webp | Enciclopedia de heridas
       <article class="feature reveal"><span class="feature-emoji" aria-hidden="true">⚠️</span><h3>Control de Interacciones</h3><p>Alerta al profesional sobre posibles incompatibilidades, interacciones y precauciones entre apósitos y otros productos antes de la aplicación.</p></article>
       <article class="feature reveal"><span class="feature-emoji" aria-hidden="true">🎨</span><h3>Interfaz de Alta Calidad</h3><p>Diseño fluido, premium y minimalista adaptado por defecto a Tema Oscuro y con soporte completo para Tema Claro o del Sistema.</p></article>
       <article class="feature reveal"><span class="feature-emoji" aria-hidden="true">🌐</span><h3>Soporte Multi-idioma</h3><p>Traducido de forma instantánea a Español, Inglés y Portugués.</p></article>
-      <article class="feature reveal"><span class="feature-emoji" aria-hidden="true">🔌</span><h3>Funcionamiento 100% Offline</h3><p>Toda la base de datos de productos y reglas clínicas se aloja en una base de datos local Room SQLite, permitiendo su uso en entornos hospitalarios o de atención domiciliaria sin necesidad de conexión a Internet.</p></article>
+      <article class="feature reveal"><span class="feature-emoji" aria-hidden="true">🔌</span><h3>Funciona sin conexión</h3><p>Toda la base de datos de productos y reglas clínicas se aloja en una base de datos local Room SQLite, permitiendo su uso en entornos hospitalarios o de atención domiciliaria sin necesidad de conexión a Internet. Solo la usan las funciones opcionales, como la sincronización o la explicación con IA.</p></article>
+      <article class="feature reveal"><span class="feature-emoji" aria-hidden="true">📅</span><h3>Agenda de curas</h3><p>Curas atrasadas, de hoy y de los próximos días de todos los pacientes, por urgencia o por habitación. Con recordatorio diario opcional a las 8:00, sin nombres de pacientes.</p></article>
+      <article class="feature reveal"><span class="feature-emoji" aria-hidden="true">🔁</span><h3>Repetir cura</h3><p>Parte de los datos de la evaluación anterior y ve directamente al resultado si la herida sigue igual. Añade notas, cambia la fecha y corrige evaluaciones ya guardadas.</p></article>
+      <article class="feature reveal"><span class="feature-emoji" aria-hidden="true">🚫</span><h3>Alergias a apósitos</h3><p>Márcalas con un toque y los productos afectados se excluyen de la recomendación, también por adhesivos y silicona. Con el látex, la app solo avisa.</p></article>
+      <article class="feature reveal"><span class="feature-emoji" aria-hidden="true">📄</span><h3>Informe PDF</h3><p>Más completo, con fotografías, varias páginas y traducido al idioma de la app.</p></article>
+      <article class="feature reveal"><span class="feature-emoji" aria-hidden="true">☁️</span><h3>Sincronización opcional</h3><p>Pacientes, heridas, evaluaciones, notas y fotos en todos tus dispositivos con tu Nextcloud o servidor WebDAV, cifrados en el teléfono antes de subirse.</p></article>
+      <article class="feature reveal"><span class="feature-emoji" aria-hidden="true">🔒</span><h3>Bloqueo de la app</h3><p>Opcional, con la huella, la cara o el PIN del teléfono. También impide las capturas de pantalla.</p></article>
     </div>
   </div>
 </section>
@@ -62,6 +68,15 @@ miscuras-3.webp | Enciclopedia de heridas
 
 <section class="section">
   <div class="container narrow">
+    <div class="callout callout--warn reveal" style="margin-bottom:2.5rem">
+      <h3>☁️ Antes de activar la sincronización</h3>
+      <ul>
+        <li>Son datos de salud: comprueba que tu centro permite guardarlos en ese servidor.</li>
+        <li>El servidor necesita HTTPS con un certificado válido.</li>
+        <li>Guarda bien la contraseña de cifrado: sin ella, los datos del servidor no se pueden recuperar.</li>
+      </ul>
+      <p>La sincronización está desactivada por defecto y no usa ningún servidor nuestro: tú eliges el tuyo.</p>
+    </div>
     <h2 class="reveal">⚖️ Licencia y propiedad de los datos</h2>
     <p class="reveal">Este proyecto se divide en dos componentes diferenciados bajo las siguientes condiciones legales:</p>
     <ul class="checklist reveal">

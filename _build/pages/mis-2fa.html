@@ -28,7 +28,7 @@ og_image: mis2fa-logo-grande.webp
     <div class="grid grid-2">
       <ul class="checklist reveal">
         <li><strong>Añadir cuentas en un segundo:</strong> escanea el QR con la cámara, léelo de una captura de pantalla o escribe la clave. También abre enlaces <code>otpauth://</code> de otras apps (pidiendo confirmación).</li>
-        <li><strong>Importa desde otras apps:</strong> Google Authenticator (QR de «Transferir cuentas», también en varios lotes), Aegis y 2FAS (exportación sin cifrar), Ente Auth (exportación en texto), Bitwarden, Proton Pass y cualquier lista de enlaces <code>otpauth://</code>.</li>
+        <li><strong>Importa desde otras apps:</strong> Google Authenticator (QR de «Transferir cuentas», también en varios lotes), Aegis y 2FAS (también sus copias cifradas), Ente Auth (exportación en texto), Bitwarden, Proton Pass y cualquier lista de enlaces <code>otpauth://</code>.</li>
         <li><strong>Todos los tipos de código:</strong> TOTP (por tiempo), HOTP (por contador) y Steam Guard; SHA-1, SHA-256 y SHA-512; de 4 a 10 cifras; cualquier periodo.</li>
         <li><strong>Pensada para usarse rápido:</strong> toca un código para copiarlo, mira el siguiente código cuando al actual le quedan pocos segundos, anillo de cuenta atrás que se pone rojo al final, búsqueda que ignora acentos, cuentas fijadas arriba.</li>
         <li><strong>Papelera sin vaciado automático:</strong> borrar una cuenta por error nunca hace que la pierdas. Al mandar algo a la papelera puedes pulsar «Deshacer».</li>
@@ -37,6 +37,8 @@ og_image: mis2fa-logo-grande.webp
         <li><strong>Transferir una cuenta</strong> a otro dispositivo mostrando su QR (pide tu huella antes).</li>
         <li><strong>Copias de seguridad:</strong> exportación cifrada con contraseña (recomendada) o en texto <code>otpauth://</code> para cambiar de app.</li>
         <li><strong>Sincronización con Nextcloud (WebDAV)</strong> automática: al hacer un cambio, al abrir la app y cada pocas horas en segundo plano.</li>
+        <li><strong>Inicio de sesión desde el navegador:</strong> entra en tu Nextcloud sin crear ni copiar contraseñas, también con verificación en dos pasos o SSO.</li>
+        <li><strong>Recordatorio de copia:</strong> te avisa si no tienes una copia reciente o si Nextcloud lleva más de 7 días sin poder sincronizar.</li>
         <li><strong>Diseño de la familia Mis Apps:</strong> tipografías Outfit e Inter, azul acero del logo como color principal con acentos menta y lavanda, tema claro, oscuro o del sistema con opción de negro puro AMOLED, e icono temático en Android 13+.</li>
         <li>Disponible en <strong>español, inglés, francés, alemán e italiano</strong>.</li>
         <li><strong>Sin anuncios, sin rastreadores, sin servicios de Google</strong> (el escáner usa ZXing, no ML Kit).</li>
@@ -54,6 +56,7 @@ og_image: mis2fa-logo-grande.webp
         <ul>
           <li>En el teléfono, las cuentas se guardan cifradas con AES-256-GCM usando una clave del Android Keystore (en el chip seguro StrongBox si el móvil lo tiene). Esa clave no puede salir del dispositivo: ni la propia app puede leerla.</li>
           <li>Bloqueo de la app con biometría fuerte (clase 3) o el PIN del dispositivo, inmediato o tras 1 o 5 minutos en segundo plano.</li>
+          <li>Contraseña propia de la app (opcional), que añade una segunda capa de cifrado.</li>
           <li>Antes de exportar o mostrar un QR se vuelve a pedir la huella o el PIN.</li>
           <li>Capturas de pantalla bloqueadas y contenido oculto en «Recientes» (desactivable).</li>
           <li>Portapapeles: los códigos se marcan como sensibles (Android 13+ no los muestra en la vista previa) y se borran a los 30 segundos.</li>
@@ -84,16 +87,15 @@ og_image: mis2fa-logo-grande.webp
   <div class="container narrow">
     <div class="section-head reveal"><span class="eyebrow">Guía</span><h2>Conectar con Nextcloud</h2></div>
     <ol class="steps reveal">
-      <li>En la web de tu Nextcloud ve a <strong>Ajustes personales → Seguridad → Dispositivos y sesiones</strong> y crea una contraseña de aplicación (por ejemplo «Mis 2FA»). No uses tu contraseña normal.</li>
-      <li>En la app, abre <strong>Ajustes (engranaje) → Sincronización</strong> e introduce:
-        <ul>
-          <li><strong>Servidor:</strong> la dirección de tu Nextcloud, p. ej. <code>https://nube.ejemplo.com</code>. También puedes pegar una URL WebDAV completa (<code>https://…/remote.php/dav/files/usuario/carpeta</code>).</li>
-          <li><strong>Usuario</strong> y la <strong>contraseña de aplicación</strong> del paso 1.</li>
-          <li><strong>Contraseña maestra:</strong> la que cifra tus códigos (mínimo 8 caracteres).</li>
-        </ul>
-      </li>
-      <li>Pulsa <strong>Conectar y cifrar</strong>. La app crea la carpeta <code>Mis2FA</code> en tu Nextcloud y sube tus cuentas cifradas en <code>Mis2FA/vault.json</code>.</li>
+      <li>En la app, abre <strong>Ajustes (engranaje) → Sincronización</strong> y escribe la dirección de tu servidor, p. ej. <code>https://nube.ejemplo.com</code>.</li>
+      <li>Pulsa <strong>Iniciar sesión en el navegador</strong>, entra con tu cuenta, autoriza Mis 2FA y vuelve a la app. Nextcloud crea una contraseña exclusiva para este dispositivo: la app nunca ve la tuya.</li>
+      <li>Escribe la <strong>contraseña maestra</strong>, la que cifra tus códigos (mínimo 8 caracteres), y pulsa <strong>Conectar y cifrar</strong>. La app crea la carpeta <code>Mis2FA</code> en tu Nextcloud y sube tus cuentas cifradas en <code>Mis2FA/vault.json</code>.</li>
     </ol>
+    <p class="reveal">¿Prefieres no usar el navegador? Crea una contraseña de aplicación en <strong>Ajustes personales → Seguridad → Dispositivos y sesiones</strong> y elige <strong>Usar una contraseña de aplicación</strong> en la app.</p>
+    <div class="callout callout--warn reveal">
+      <h3>Si actualizas a la 1.0.2</h3>
+      <p>Si conectaste Nextcloud pegando la dirección WebDAV que muestra en sus ajustes (<code>…/remote.php/dav/files/usuario/</code>), desconecta y vuelve a conectar. La bóveda se guardaba fuera de la carpeta <code>Mis2FA</code> y no se sincronizaba con tus otros dispositivos.</p>
+    </div>
   </div>
 </section>
 
