@@ -7,9 +7,9 @@ nav: mis-apps
   <div class="container prose">
     <nav class="breadcrumb" aria-label="Ruta"><a href="mis-apps">Mis Apps</a><span aria-hidden="true">›</span>Mis Tareas · Política de privacidad</nav>
     <h1>Política de privacidad de Mis Tareas</h1>
-    <p class="updated">🗓️ Última actualización: 16 de noviembre de 2026</p>
+    <p class="updated">🗓️ Última actualización: 28 de diciembre de 2026</p>
 
-    <p>Mis Tareas es una aplicación de listas y tareas para Android, de código abierto (licencia GPL v3), desarrollada por <a href="sobre-mi">ferlagod</a> («nosotros»). Esta política explica qué datos maneja la aplicación y cómo lo hace.</p>
+    <p>Mis Tareas es una aplicación de listas y tareas para Android, Windows, macOS y Linux, de código abierto (licencia GPL v3), desarrollada por <a href="sobre-mi">ferlagod</a> («nosotros»). Esta política explica qué datos maneja la aplicación y cómo lo hace.</p>
 
     <div class="callout callout--info">
       <h3>Resumen</h3>
@@ -21,13 +21,13 @@ nav: mis-apps
     </div>
 
     <h2>Datos que se guardan en tu dispositivo</h2>
-    <p>La aplicación guarda en el almacenamiento interno de tu teléfono:</p>
+    <p>La aplicación guarda en el almacenamiento interno de tu teléfono o en la carpeta de datos de tu usuario en el ordenador:</p>
     <ul>
       <li>Tus listas y tareas, con todo su contenido: títulos, notas, fechas, recordatorios, etiquetas, subtareas, colores, etc.</li>
       <li>Tus preferencias de la aplicación, como el tema, el idioma, el orden de las listas o la hora del resumen diario.</li>
-      <li>Si activas la sincronización, la dirección del servidor, tu nombre de usuario y tu contraseña de aplicación. <strong>Las credenciales se guardan cifradas</strong> con el Android Keystore del dispositivo.</li>
+      <li>Si activas la sincronización, la dirección del servidor, tu nombre de usuario y tu contraseña de aplicación. <strong>Las credenciales se guardan cifradas</strong> con el Android Keystore en el móvil y, en el ordenador, con una clave guardada en el llavero del sistema (si no hay llavero, en un archivo que solo puede leer tu usuario).</li>
     </ul>
-    <p>Nosotros no tenemos acceso a nada de esto. Si desinstalas la app o borras sus datos, todo se elimina del dispositivo.</p>
+    <p>Nosotros no tenemos acceso a nada de esto. En Android, si desinstalas la app o borras sus datos, todo se elimina del dispositivo. En el ordenador, borra también la carpeta de datos de Mis Tareas para eliminarlo todo.</p>
 
     <h2>Sincronización (opcional)</h2>
     <p>Mis Tareas funciona sin conexión y sin cuenta. Si activas la sincronización en <strong>Ajustes → Sincronización</strong>, la app se conecta <strong>solo al servidor que indiques tú</strong> (por ejemplo, tu propio Nextcloud o cualquier otro servidor CalDAV o WebDAV) para enviar y recibir tus listas y tareas.</p>
@@ -36,6 +36,9 @@ nav: mis-apps
       <li>El tratamiento de los datos en ese servidor lo decide quien lo gestiona (tú o tu proveedor) y se rige por su propia política de privacidad.</li>
       <li>Te recomendamos usar una conexión cifrada (<code>https://</code>).</li>
     </ul>
+
+    <h2>Aviso de actualizaciones (solo en escritorio)</h2>
+    <p>La versión de escritorio consulta al abrirse la API pública de GitHub para saber si hay una versión nueva. No envía tus tareas ni tus credenciales, pero GitHub recibe tu dirección IP, como en cualquier visita web, y la trata según su propia política de privacidad. Puedes desactivar este aviso en <strong>Ajustes</strong>.</p>
 
     <h2>Listas compartidas</h2>
     <p>Si compartes una lista con el modo Nextcloud Tasks, la búsqueda de personas o grupos y la propia compartición se hacen a través de <strong>tu servidor Nextcloud</strong>. Las personas con las que compartas la lista podrán ver su contenido y, si les das permiso, también editarlo.</p>
@@ -46,7 +49,7 @@ nav: mis-apps
     <h2>Copias de seguridad de Android</h2>
     <p>Si tienes activada la copia de seguridad del sistema Android, este puede incluir tus listas, tareas y preferencias en la copia que gestiona Google, o pasarlas al nuevo dispositivo cuando cambies de móvil. <strong>Las credenciales de sincronización nunca se incluyen.</strong> Puedes desactivar esta copia desde los ajustes del sistema; el servicio se rige por la política de privacidad de Google.</p>
 
-    <h2>Permisos que usa la aplicación</h2>
+    <h2>Permisos que usa la aplicación en Android</h2>
     <ul>
       <li><strong>Internet y estado de la red:</strong> solo para sincronizar con el servidor que configures.</li>
       <li><strong>Notificaciones:</strong> para mostrar recordatorios y el resumen diario.</li>
@@ -62,7 +65,7 @@ nav: mis-apps
     <p>Como no tratamos datos personales tuyos, no guardamos información que podamos consultar, corregir o borrar. Tus datos están siempre bajo tu control: puedes modificarlos o eliminarlos desde la propia app, desde tu servidor de sincronización o desinstalando la aplicación.</p>
 
     <h2>Código abierto</h2>
-    <p>El código de Mis Tareas es público y cualquiera puede comprobar lo que se describe aquí: <a href="https://github.com/MisApps-labs/Mis_Tareas" rel="noopener" target="_blank">https://github.com/MisApps-labs/Mis_Tareas</a></p>
+    <p>El código de Mis Tareas es público y cualquiera puede comprobar lo que se describe aquí: <a href="https://github.com/MisApps-labs/Mis_Tareas" rel="noopener" target="_blank">https://github.com/MisApps-labs/Mis_Tareas</a> (Android) y <a href="https://github.com/MisApps-labs/mis_tareas_desktop" rel="noopener" target="_blank">https://github.com/MisApps-labs/mis_tareas_desktop</a> (escritorio).</p>
 
     <h2>Cambios en esta política</h2>
     <p>Si cambia esta política, publicaremos la nueva versión en esta página con su fecha de actualización.</p>
