@@ -1,5 +1,5 @@
 title: Política de privacidad de Mis Notas
-description: Política de privacidad de Mis Notas: no recoge ningún dato. Tus notas se guardan en tu teléfono y, si lo activas, se sincronizan cifradas con tu Nextcloud.
+description: Política de privacidad de Mis Notas: no recoge ningún dato. Tus notas se guardan en tu teléfono y, si lo activas, se sincronizan con tu propio servidor.
 accent: misnotas
 nav: mis-apps
 ---
@@ -7,11 +7,11 @@ nav: mis-apps
   <div class="container prose">
     <nav class="breadcrumb" aria-label="Ruta"><a href="mis-notas">Mis Notas</a><span aria-hidden="true">›</span>Política de privacidad</nav>
     <h1>Política de privacidad de Mis Notas</h1>
-    <p class="updated">🗓️ Última actualización: 8 de noviembre de 2026</p>
+    <p class="updated">🗓️ Última actualización: 29 de diciembre de 2026</p>
 
     <div class="callout callout--info">
       <h3>En resumen</h3>
-      <p>Mis Notas no recoge ningún dato tuyo. No hay anuncios, analítica, rastreadores ni cuentas. Tus notas se guardan en tu teléfono y, solo si tú lo activas, se sincronizan <strong>cifradas</strong> con el servidor Nextcloud que tú elijas. El desarrollador no tiene acceso a ellas en ningún caso.</p>
+      <p>Mis Notas no recoge ningún dato tuyo. No hay anuncios, analítica, rastreadores ni cuentas. Tus notas se guardan en tu teléfono y, solo si tú lo activas, se sincronizan con el servidor Nextcloud o WebDAV que tú elijas, <strong>cifradas</strong> salvo que escojas expresamente el modo sin cifrar. El desarrollador no tiene acceso a ellas en ningún caso.</p>
     </div>
 
     <h2>1. Quién es el responsable</h2>
@@ -23,29 +23,31 @@ nav: mis-apps
 
     <h2>3. Datos que se guardan en tu dispositivo</h2>
     <ul>
-      <li><strong>Notas, carpetas e imágenes</strong> que tú creas. Se guardan en el almacenamiento privado de la app, al que otras apps no pueden acceder, y quedan protegidas por el cifrado del propio dispositivo.</li>
+      <li><strong>Notas, carpetas, imágenes y archivos adjuntos</strong> que tú añades, y el historial de versiones de cada nota. Se guardan en el almacenamiento privado de la app, al que otras apps no pueden acceder, y quedan protegidas por el cifrado del propio dispositivo.</li>
       <li><strong>Preferencias</strong> de la app: tema, idioma, orden de las notas, etc.</li>
-      <li>Si conectas Nextcloud: la <strong>dirección del servidor, tu usuario y la contraseña de aplicación</strong>, junto con la clave de cifrado derivada de tu contraseña maestra. Se guardan cifrados con el almacén de claves seguro de Android (Android Keystore).</li>
+      <li>Si conectas un servidor: su <strong>dirección, tu usuario y la contraseña</strong> (en Nextcloud, una contraseña de aplicación), junto con la clave de cifrado derivada de tu contraseña maestra. Se guardan cifrados con el almacén de claves seguro de Android (Android Keystore).</li>
     </ul>
     <p>Tu <strong>contraseña maestra</strong> no se guarda en ningún sitio ni se envía nunca a ningún servidor.</p>
     <p>Las imágenes que añades a una nota se eligen con el selector de fotos del sistema. La app solo accede a las imágenes que tú seleccionas y guarda una copia comprimida dentro de la nota.</p>
 
-    <h2>4. Sincronización opcional con Nextcloud</h2>
-    <p>Si decides activarla, la app se conecta <strong>únicamente al servidor Nextcloud (WebDAV) que tú indicas</strong>, siempre mediante conexión segura HTTPS. El desarrollador no opera ese servidor ni tiene acceso a él.</p>
+    <h2>4. Sincronización opcional con tu servidor</h2>
+    <p>Si decides activarla, la app se conecta <strong>únicamente al servidor Nextcloud, ownCloud o WebDAV que tú indicas</strong>, mediante conexión segura HTTPS. Solo se admite HTTP sin cifrar para servidores de tu red local, con un aviso previo: en ese caso, tu usuario y tu contraseña viajan sin cifrar por esa red. El desarrollador no opera ese servidor ni tiene acceso a él.</p>
     <ul>
-      <li>Antes de salir del teléfono, cada nota, carpeta e imagen se <strong>cifra de extremo a extremo</strong> con AES-256-GCM, con una clave derivada de tu contraseña maestra. El título, el contenido, la carpeta, el color y las fechas van dentro del bloque cifrado.</li>
-      <li>El servidor solo almacena datos ilegibles. Quien lo administre puede ver cuántos ficheros hay, su tamaño aproximado y cuándo cambian, pero no su contenido.</li>
-      <li>Tu usuario y tu contraseña de aplicación se envían a tu servidor para identificarte, igual que en cualquier cliente de Nextcloud.</li>
-      <li>Si olvidas la contraseña maestra, nadie puede descifrar las notas guardadas en el servidor, tampoco el desarrollador.</li>
+      <li>En el modo cifrado, antes de salir del teléfono cada nota, carpeta y adjunto se <strong>cifra de extremo a extremo</strong> con AES-256-GCM, con una clave derivada de tu contraseña maestra. El título, el contenido, la carpeta, el color y las fechas van dentro del bloque cifrado.</li>
+      <li>En ese modo, el servidor solo almacena datos ilegibles. Quien lo administre puede ver cuántos ficheros hay, su tamaño aproximado y cuándo cambian, pero no su contenido.</li>
+      <li>Si al conectar eliges el modo <strong>sin cifrar (.md)</strong>, las notas y los adjuntos se guardan legibles en tu servidor, y quien lo administre puede leerlos.</li>
+      <li>Tu usuario y tu contraseña se envían a tu servidor para identificarte, igual que en cualquier cliente de Nextcloud o WebDAV.</li>
+      <li>Si olvidas la contraseña maestra y no tienes clave de recuperación, nadie puede descifrar las notas guardadas en el servidor, tampoco el desarrollador.</li>
     </ul>
 
     <h2>5. Permisos que usa la app</h2>
     <div class="table-wrap"><table>
       <thead><tr><th scope="col">Permiso</th><th scope="col">Para qué se usa</th></tr></thead>
       <tbody>
-        <tr><td>Internet y estado de la red</td><td>Sincronizar con tu servidor Nextcloud, solo si la has activado.</td></tr>
+        <tr><td>Internet y estado de la red</td><td>Sincronizar con tu servidor, solo si la has activado.</td></tr>
         <tr><td>Biometría</td><td>Desbloquear la app con huella, cara o PIN, si activas el bloqueo. La verificación la hace el sistema Android: la app nunca accede a tus datos biométricos.</td></tr>
-        <tr><td>Ejecutar en segundo plano, mantener el dispositivo activo e iniciar al encender</td><td>Los usa el sistema de tareas de Android (WorkManager) para sincronizar periódicamente con tu Nextcloud, solo si la sincronización está activada.</td></tr>
+        <tr><td>Notificaciones</td><td>Mostrar los recordatorios que pones a tus notas.</td></tr>
+        <tr><td>Ejecutar en segundo plano, mantener el dispositivo activo e iniciar al encender</td><td>Los usa el sistema de tareas de Android (WorkManager) para sincronizar periódicamente con tu servidor, solo si la sincronización está activada. El inicio al encender sirve también para reprogramar los recordatorios.</td></tr>
       </tbody>
     </table></div>
 
@@ -53,6 +55,7 @@ nav: mis-apps
     <ul>
       <li><strong>Compartir:</strong> cuando envías una nota a otra app, solo se comparte lo que tú eliges y con la app que tú eliges. Lo que esa app haga con ello se rige por su propia política.</li>
       <li><strong>Recibir contenido:</strong> si compartes texto o fotos desde otra app hacia Mis Notas, solo se usa para crear una nota en tu dispositivo.</li>
+      <li><strong>Dictado por voz:</strong> si lo usas, la voz la procesa el servicio de reconocimiento de voz de tu teléfono, según su propia política. Mis Notas solo recibe el texto.</li>
       <li><strong>Exportar:</strong> la copia de seguridad en Markdown se guarda <strong>sin cifrar</strong> en el lugar que tú elijas. Guárdala en un sitio de confianza.</li>
       <li><strong>Copia en la nube de Google:</strong> las notas y las credenciales están excluidas de la copia de seguridad automática de Android. Al pasar los datos de un móvil a otro con cable o por red local se copian las notas, pero no las credenciales.</li>
     </ul>
@@ -60,8 +63,8 @@ nav: mis-apps
     <h2>7. Cómo borrar tus datos</h2>
     <ul>
       <li><strong>En el teléfono:</strong> desinstalar la app o borrar sus datos desde los ajustes de Android elimina todas las notas, imágenes y credenciales guardadas en el dispositivo.</li>
-      <li><strong>En tu servidor:</strong> las notas sincronizadas están en la carpeta <code>MisNotas</code> de tu Nextcloud. Puedes borrarla cuando quieras desde Nextcloud.</li>
-      <li>Desconectar la cuenta en <strong>Ajustes → Sincronización con Nextcloud</strong> borra del teléfono el usuario, la contraseña de aplicación y la clave.</li>
+      <li><strong>En tu servidor:</strong> las notas sincronizadas están en la carpeta <code>MisNotas</code> de tu Nextcloud, en <code>Notes</code> si usas el modo sin cifrar o en la carpeta que indicaste si usas otro WebDAV. Puedes borrarlas cuando quieras desde el propio servidor.</li>
+      <li>Desconectar la cuenta en <strong>Ajustes → Sincronización</strong> borra del teléfono el usuario, la contraseña de aplicación y la clave.</li>
     </ul>
     <p>Como el desarrollador no guarda ningún dato tuyo, no hay nada que solicitarle para borrar.</p>
 

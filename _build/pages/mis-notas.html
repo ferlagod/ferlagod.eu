@@ -1,5 +1,5 @@
 title: Mis Notas
-description: Mis Notas, notas en Markdown para Android, escritorio y navegador, con carpetas y sincronización cifrada de extremo a extremo con tu Nextcloud. Software libre GPL v3.
+description: Mis Notas, notas en Markdown para Android, escritorio y navegador, con carpetas y sincronización cifrada de extremo a extremo con tu Nextcloud o cualquier WebDAV. Software libre GPL v3.
 accent: misnotas
 nav: mis-apps
 og_image: misnotas-banner.webp
@@ -37,25 +37,41 @@ misnotas-escritorio-2.webp | Inicio en escritorio
 
 <section class="section">
   <div class="container">
-    <div class="section-head reveal"><span class="eyebrow">Características</span><h2>Todo lo que esperas de una app de notas</h2></div>
+    <div class="section-head reveal"><span class="eyebrow">Novedades</span><h2>Lo último en Mis Notas</h2></div>
+    <div class="grid grid-3">
+      <article class="feature reveal"><span class="feature-emoji" aria-hidden="true">📋</span><h3>Copia sin editar</h3><p>Selecciona y copia texto mientras lees una nota: con una pulsación larga en Android o arrastrando con el ratón en el ordenador.</p></article>
+      <article class="feature reveal"><span class="feature-emoji" aria-hidden="true">⚡</span><h3>Sincronización más rápida</h3><p>En Android y en escritorio, las notas, carpetas y adjuntos se transfieren varios a la vez. Se nota sobre todo con muchas notas pendientes.</p></article>
+      <article class="feature reveal"><span class="feature-emoji" aria-hidden="true">🔧</span><h3>Cambio de servidor corregido</h3><p>Pegar la dirección de otro servidor ya no hace fallar la conexión, ni en Android, ni en escritorio, ni en la extensión.</p></article>
+    </div>
+    <p class="muted reveal" style="margin-top:1.5rem">En Android, el menú de una tarea (subir, bajar, duplicar…) se abre ahora tocando el asa de puntos de su derecha.</p>
+  </div>
+</section>
+
+<section class="section section--alt">
+  <div class="container">
+    <div class="section-head reveal"><span class="eyebrow">Características</span><h2>Todo lo que esperas de una app de notas</h2><p>Esta lista describe la app para Android. La de escritorio comparte lo esencial, pero no todas las funciones.</p></div>
     <div class="grid grid-2">
       <ul class="checklist reveal">
         <li><strong>Local primero:</strong> funciona sin conexión y sin cuenta. La sincronización es opcional.</li>
         <li>Carpetas anidadas con colores, notas fijadas y papelera con restauración (y vaciado automático a los 30 días, desactivable).</li>
         <li><strong>Markdown:</strong> títulos, negrita, cursiva, tachado, código, bloques de código, citas, listas, listas numeradas, tablas, enlaces (también direcciones sueltas), separadores y listas de tareas que se marcan con un toque.</li>
-        <li><strong>Editor cómodo:</strong> deshacer/rehacer, las listas continúan solas al pulsar Intro, barra de formato que actúa sobre la línea o la selección, contador de palabras y tiempo de lectura.</li>
-        <li><strong>Imágenes adjuntas</strong> (varias a la vez; se comprimen a WebP y se sincronizan como ficheros cifrados aparte) con visor a pantalla completa y zoom.</li>
-        <li><strong>Selección múltiple</strong> con pulsación larga: fijar, cambiar color, mover de carpeta o borrar varias notas a la vez, y «Deshacer» al mandar algo a la papelera.</li>
+        <li><strong>Editor cómodo:</strong> deshacer/rehacer, las listas continúan solas al pulsar Intro, barra de formato que actúa sobre la línea o la selección, buscar y reemplazar, dictado por voz, contador de palabras y tiempo de lectura.</li>
+        <li><strong>Enlaces entre notas</strong> con <code>[[Título]]</code>, <strong>etiquetas</strong> con <code>#hashtags</code> en el propio texto y <strong>plantillas</strong>.</li>
+        <li><strong>Imágenes adjuntas</strong> (varias a la vez; se comprimen a WebP y se sincronizan como ficheros cifrados aparte) con visor a pantalla completa y zoom, y cualquier otro archivo de hasta 25 MB.</li>
+        <li><strong>Selección múltiple</strong> con pulsación larga: fijar, cambiar color, mover de carpeta, archivar o borrar varias notas a la vez, y «Deshacer» al mandar algo a la papelera.</li>
+        <li><strong>Widgets y recordatorios</strong>, también repetidos cada día, semana, mes o año.</li>
         <li>Vista de cuadrícula o lista, orden por fecha o título, búsqueda instantánea que ignora acentos y resalta los resultados, progreso de las listas de tareas en cada tarjeta.</li>
-        <li><strong>Compartir:</strong> envía notas a otras apps, cópialas o duplícalas, y crea notas desde «Compartir» en cualquier app (texto o imágenes). Acceso directo «Nueva nota» manteniendo pulsado el icono.</li>
+        <li><strong>Compartir:</strong> envía notas a otras apps, cópialas, duplícalas o expórtalas a Markdown o PDF, y crea notas desde «Compartir» en cualquier app (texto o imágenes). Acceso directo «Nueva nota» manteniendo pulsado el icono.</li>
       </ul>
       <ul class="checklist reveal">
         <li><strong>Copia de seguridad en Markdown:</strong> exporta todo a un ZIP (carpetas, imágenes y metadatos) e importa <code>.zip</code>, <code>.md</code> y <code>.txt</code>. Compatible con Obsidian, Joplin, etc.</li>
-        <li><strong>Bloqueo de la app</strong> con huella, cara o PIN del dispositivo, y contenido oculto en las apps recientes.</li>
+        <li><strong>Importa desde otras apps:</strong> Google Keep, Joplin, Evernote, Simplenote y Standard Notes.</li>
+        <li><strong>Bloqueo de la app</strong> o de notas sueltas con huella, cara o PIN del dispositivo, y contenido oculto en las apps recientes.</li>
         <li><strong>Móviles plegables y tablets:</strong> en pantallas anchas la lista y la nota se ven lado a lado; al plegar el móvil la nota sigue abierta sin perder nada.</li>
-        <li><strong>Sincronización con Nextcloud (WebDAV)</strong> automática: al abrir la app, al editar y cada ~30 minutos en segundo plano.</li>
-        <li><strong>Cifrado de extremo a extremo AES-256-GCM</strong> con una contraseña maestra que nunca sale del dispositivo.</li>
-        <li><strong>Sin conflictos silenciosos:</strong> si una nota se edita a la vez en dos dispositivos, se conservan ambas versiones.</li>
+        <li><strong>Sincronización con Nextcloud, ownCloud o cualquier WebDAV</strong> automática: al abrir la app, al editar y cada ~30 minutos en segundo plano.</li>
+        <li><strong>Cifrado de extremo a extremo AES-256-GCM</strong> con una contraseña maestra que nunca sale del dispositivo, y clave de recuperación opcional. Si lo prefieres, en Android hay un modo sin cifrar compatible con Nextcloud Notes.</li>
+        <li><strong>Sin conflictos silenciosos:</strong> si una nota se edita a la vez en dos dispositivos, los cambios en líneas distintas se fusionan solos; si chocan, se conservan ambas versiones.</li>
+        <li><strong>Historial de versiones</strong> de cada nota, guardado en el dispositivo.</li>
         <li><strong>Diseño de la familia Mis Apps</strong> (compartido con Mis Podcast): tipografías Outfit e Inter, verde del logo como color principal, tema claro, oscuro o del sistema con opción de negro puro AMOLED, e icono temático en Android 13+.</li>
         <li>Disponible en <strong>español, inglés, francés, alemán e italiano</strong>: se elige en Ajustes (o «Idioma del sistema»). En Android 13+ también desde los ajustes de idioma del sistema.</li>
         <li><strong>Sin anuncios, sin rastreadores, sin servicios de Google.</strong></li>
@@ -64,7 +80,7 @@ misnotas-escritorio-2.webp | Inicio en escritorio
   </div>
 </section>
 
-<section class="section section--alt" id="descargas">
+<section class="section" id="descargas">
   <div class="container">
     <div class="section-head reveal"><span class="eyebrow">Descargas</span><h2>Llévate Mis Notas a todas partes</h2></div>
     <div class="grid grid-3">
@@ -96,7 +112,7 @@ misnotas-escritorio-2.webp | Inicio en escritorio
   </div>
 </section>
 
-<section class="section">
+<section class="section section--alt">
   <div class="container narrow">
     <div class="callout callout--info reveal">
       <h3>Licencia</h3>
