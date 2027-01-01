@@ -438,11 +438,13 @@ a.card:hover .card-more svg, .card.is-link:hover .card-more svg { translate: 4px
 [data-accent="mislibros"]  { --accent: #9a4a63; }
 [data-accent="misturnos"]  { --accent: #b0643c; }
 [data-accent="musika"]     { --accent: #5f8a45; }
+[data-accent="teklado"]    { --accent: #0b7a63; }
 [data-accent="win11"]      { --accent: #0b6bcb; }
 :root[data-theme="dark"] [data-accent="mislibros"] { --accent: #e59ab2; }
 :root[data-theme="dark"] [data-accent="misturnos"] { --accent: #d98b61; }
 :root[data-theme="dark"] [data-accent="win11"] { --accent: #4ea1f3; }
 :root[data-theme="dark"] [data-accent="musika"] { --accent: #9cc27f; }
+:root[data-theme="dark"] [data-accent="teklado"] { --accent: #4fe0bb; }
 
 .eyebrow { font-family: var(--font-mono); letter-spacing: .04em; text-transform: none; font-size: .82rem; }
 .eyebrow::before { content: "// "; opacity: .55; }

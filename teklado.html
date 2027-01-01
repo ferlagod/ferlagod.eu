@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="es" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Teklado · ferlagod.eu</title>
+  <meta name="description" content="Teklado, teclado libre y privado para Android, sin permiso de Internet. 32 lenguas de la Unión Europea, escritura deslizando y a mano, portapapeles, emojis y temas. Software libre GPL v3.">
+  <meta name="author" content="Fernando Lago (ferlagod)">
+  <link rel="canonical" href="https://ferlagod.eu/teklado">
+  <meta name="theme-color" content="#1d3753">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:site_name" content="ferlagod.eu">
+  <meta property="og:title" content="Teklado · ferlagod.eu">
+  <meta property="og:description" content="Teklado, teclado libre y privado para Android, sin permiso de Internet. 32 lenguas de la Unión Europea, escritura deslizando y a mano, portapapeles, emojis y temas. Software libre GPL v3.">
+  <meta property="og:url" content="https://ferlagod.eu/teklado">
+  <meta property="og:image" content="https://ferlagod.eu/assets/img/teklado-banner.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@ferlagod">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="48x48" href="assets/img/favicon-48.png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="me" href="https://frikiverse.zone/@ferlagod">
+  <script>
+    (function () {
+      var d = document.documentElement;
+      d.classList.remove('no-js');
+      var t = null;
+      try { t = localStorage.getItem('theme'); } catch (e) {}
+      if (!t) t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      d.setAttribute('data-theme', t);
+    })();
+  </script>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/main.js" defer></script>
+</head>
+<body data-accent="teklado">
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="./" aria-label="ferlagod.eu, ir al inicio">
+        <img src="assets/img/icon-192.png" alt="" width="38" height="38">
+        <span>ferlagod<b>.eu</b></span>
+      </a>
+
+      <nav class="main-nav" id="menu" aria-label="Principal">
+        <ul>
+          <li data-nav="inicio"><a href="./">Inicio</a></li>
+          <li class="has-sub" data-nav="mis-apps">
+            <button class="nav-toggle-sub" type="button" aria-expanded="false" aria-controls="sub-misapps">Mis Apps
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </button>
+            <ul class="submenu" id="sub-misapps">
+              <li><a href="mis-apps"><img src="assets/img/misnotas-logo.webp" alt=""><span>Gama Mis Apps<small>Todo el ecosistema</small></span></a></li>
+              <li><a href="mis-curas"><img src="assets/img/miscuras-logo.webp" alt=""><span>Mis Curas<small>Guía de apósitos para enfermería</small></span></a></li>
+              <li><a href="mis-podcast"><img src="assets/img/mispodcast-logo.webp" alt=""><span>Mis Podcast<small>Reproductor libre y privado</small></span></a></li>
+              <li><a href="mis-notas"><img src="assets/img/misnotas-logo.webp" alt=""><span>Mis Notas<small>Notas cifradas con Nextcloud</small></span></a></li>
+              <li><a href="mis-tareas"><img src="assets/img/mistareas-logo.webp" alt=""><span>Mis Tareas<small>Listas sincronizadas con Nextcloud</small></span></a></li>
+              <li><a href="mis-libros"><img src="assets/img/mislibros-logo.webp" alt=""><span>Mis Libros<small>Tu historial de lecturas</small></span></a></li>
+              <li><a href="mis-2fa"><img src="assets/img/mis2fa-logo.webp" alt=""><span>Mis 2FA<small>Códigos de verificación libres</small></span></a></li>
+              <li><a href="mis-marcadores"><img src="assets/img/mismarcadores-logo.webp" alt=""><span>Mis Marcadores<small>Marcadores sincronizados</small></span></a></li>
+              <li><a href="mis-turnos"><img src="assets/img/misturnos-logo.webp" alt=""><span>Mis Turnos<small>Cuadrantes sociosanitarios</small></span></a></li>
+            </ul>
+          </li>
+          <li class="has-sub" data-nav="bibliohouse">
+            <button class="nav-toggle-sub" type="button" aria-expanded="false" aria-controls="sub-bibliohouse">BiblioHouse
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </button>
+            <ul class="submenu" id="sub-bibliohouse">
+              <li><a href="bibliohouse"><img src="assets/img/bibliohouse-logo.webp" alt=""><span>BiblioHouse<small>Visión general del proyecto</small></span></a></li>
+              <li><a href="bibliohouse-escritorio"><img src="assets/img/bibliohouse-logo-round.webp" alt=""><span>Escritorio<small>Windows, macOS y Linux</small></span></a></li>
+              <li><a href="bibliohouse-android"><img src="assets/img/bibliohouse-android-logo.webp" alt=""><span>Android<small>Kotlin + Jetpack Compose</small></span></a></li>
+            </ul>
+          </li>
+          <li data-nav="rocinante"><a href="rocinante">Rocinante</a></li>
+          <li data-nav="dosisapp"><a href="dosisapp">DosisApp</a></li>
+          <li class="has-sub is-active" data-nav="laboratorio">
+            <button class="nav-toggle-sub" type="button" aria-expanded="false" aria-controls="sub-lab">Laboratorio
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </button>
+            <ul class="submenu" id="sub-lab">
+              <li><a href="musika"><img src="assets/img/musika-logo.png" alt=""><span>Musika<small>Reproductor de música local</small></span></a></li>
+              <li><a href="teklado" aria-current="page"><img src="assets/img/teklado-logo.webp" alt=""><span>Teklado<small>Teclado privado para Android</small></span></a></li>
+              <li><a href="win11-privacidad"><span class="submenu-glyph" aria-hidden="true">⊞</span><span>Win11-Privacidad<small>Windows 11 sin telemetría</small></span></a></li>
+              <li><a href="./#laboratorio"><span class="submenu-glyph" aria-hidden="true">🚀</span><span>Últimas versiones<small>Lo último publicado en GitHub</small></span></a></li>
+            </ul>
+          </li>
+          <li data-nav="sobre-mi"><a href="sobre-mi">Sobre mí</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn search-btn" type="button" aria-label="Buscar en la web (Ctrl+K)" data-cmdk-open>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          <kbd>⌘K</kbd>
+        </button>
+        <button class="icon-btn theme-toggle" type="button" aria-label="Cambiar tema claro/oscuro">
+          <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+          <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        </button>
+        <button class="icon-btn menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="contenido">
+<section class="hero">
+  <div class="container hero-grid">
+    <div>
+      <span class="eyebrow">Teclado privado para Android</span>
+      <span class="release-pill">Versión preliminar · 0.0.1</span>
+      <h1>Teklado</h1>
+      <p class="lead">Un teclado ve todo lo que escribes. Teklado está hecho para que eso se quede en tu móvil: no tiene permiso de Internet.</p>
+      <p>Es la primera versión de prueba, así que puede tener fallos. Hasta ahora se ha probado en un Pixel 8; si lo usas en otro móvil, un plegable o una tableta, <a href="https://github.com/ferlagod/Teklado/issues" rel="noopener" target="_blank">cuéntame qué tal</a>.</p>
+      <div class="hero-tags"><span class="tag">Android 8.0+</span><span class="tag">Sin Internet</span><span class="tag">32 lenguas</span><span class="tag tag--neutral">GPL v3</span></div>
+      <div class="store-badges">
+        <a href="https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/ferlagod/Teklado" rel="noopener" target="_blank"><img src="assets/img/badge-obtainium.png" alt="Consíguelo con Obtainium" height="56"></a>
+        <a href="https://github.com/ferlagod/Teklado/releases" rel="noopener" target="_blank"><img src="assets/img/badge-github.png" alt="Descárgalo en GitHub" height="56"></a>
+      </div>
+    </div>
+    <div class="hero-media round"><img src="assets/img/teklado-logo.webp" alt="Logotipo de Teklado: una tecla que sonríe" fetchpriority="high"></div>
+  </div>
+</section>
+
+<section class="section section--alt">
+  <div class="container">
+    <div class="section-head reveal"><span class="eyebrow">Funciones</span><h2>Escribe con tus datos en casa</h2></div>
+    <div class="grid grid-3">
+      <article class="feature reveal"><span class="feature-emoji" aria-hidden="true">🔒</span><h3>Sin permiso de Internet</h3><p>Lo que escribes y lo que el teclado aprende se queda en tu móvil. Sin anuncios, sin estadísticas y sin cuenta. Puedes borrar lo aprendido cuando quieras.</p></article>
+      <article class="feature reveal"><span class="feature-emoji" aria-hidden="true">🕶️</span><h3>Incógnito automático</h3><p>Se activa solo en las contraseñas y en las apps que lo piden. El texto copiado caduca en una hora, salvo lo que fijes.</p></article>
+      <article class="feature reveal"><span class="feature-emoji" aria-hidden="true">👆</span><h3>Desliza o pulsa</h3><p>Escritura deslizando, autocorrección, sugerencias y predicción de la siguiente palabra, que aprenden de ti sin salir del dispositivo.</p></article>
+      <article class="feature reveal"><span class="feature-emoji" aria-hidden="true">🌍</span><h3>32 lenguas</h3><p>Las 24 oficiales de la Unión Europea, además de catalán, gallego, euskera, occitano, frisón, sami, luxemburgués y turco. Hasta cuatro a la vez.</p></article>
+      <article class="feature reveal"><span class="feature-emoji" aria-hidden="true">✍️</span><h3>Escritura a mano</h3><p>Reconoce letra de imprenta en alfabeto latino, sin conexión. Todavía no lee cursiva, griego ni cirílico.</p></article>
+      <article class="feature reveal"><span class="feature-emoji" aria-hidden="true">📋</span><h3>Portapapeles y edición</h3><p>Elementos fijados, lo último copiado a un toque, panel para mover el cursor y seleccionar, y deshacer y rehacer.</p></article>
+      <article class="feature reveal"><span class="feature-emoji" aria-hidden="true">⚡</span><h3>Atajos y corrector</h3><p>Abreviaturas que se convierten en frases, con fecha y hora, y corrector ortográfico para otras aplicaciones.</p></article>
+      <article class="feature reveal"><span class="feature-emoji" aria-hidden="true">😀</span><h3>Emojis</h3><p>Búsqueda por palabras, sugerencias mientras escribes y tono de piel recordado.</p></article>
+      <article class="feature reveal"><span class="feature-emoji" aria-hidden="true">🎨</span><h3>A tu medida</h3><p>Temas de color, degradados o tu foto; a una mano, flotante o partido. Con Colemak, Dvorak y fila de programador.</p></article>
+    </div>
+    <p class="muted reveal" style="margin-top:1.5rem">El dictado y la traducción también están, pero dependen de lo que tu móvil ofrezca en el propio dispositivo. La calidad varía según el idioma: el <a href="https://github.com/ferlagod/Teklado#idiomas" rel="noopener" target="_blank">estado de cada uno</a> está en GitHub.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head reveal"><span class="eyebrow">Recorrido visual</span><h2>Capturas de pantalla</h2></div>
+<div class="gallery ">
+  <figure><button type="button" aria-label="Ampliar: Sugerencias mientras escribes"><img src="assets/img/teklado-1.webp" alt="Sugerencias mientras escribes" loading="lazy" decoding="async"></button></figure>
+  <figure><button type="button" aria-label="Ampliar: Emoji sugerido por la palabra"><img src="assets/img/teklado-2.webp" alt="Emoji sugerido por la palabra" loading="lazy" decoding="async"></button></figure>
+  <figure><button type="button" aria-label="Ampliar: Selector de emojis"><img src="assets/img/teklado-3.webp" alt="Selector de emojis" loading="lazy" decoding="async"></button></figure>
+  <figure><button type="button" aria-label="Ampliar: Escritura a mano"><img src="assets/img/teklado-4.webp" alt="Escritura a mano" loading="lazy" decoding="async"></button></figure>
+  <figure><button type="button" aria-label="Ampliar: Menú de herramientas"><img src="assets/img/teklado-5.webp" alt="Menú de herramientas" loading="lazy" decoding="async"></button></figure>
+  <figure><button type="button" aria-label="Ampliar: Lo último copiado, a un toque"><img src="assets/img/teklado-6.webp" alt="Lo último copiado, a un toque" loading="lazy" decoding="async"></button></figure>
+  <figure><button type="button" aria-label="Ampliar: Modo a una mano con el tema Índigo"><img src="assets/img/teklado-7.webp" alt="Modo a una mano con el tema Índigo" loading="lazy" decoding="async"></button></figure>
+  <figure><button type="button" aria-label="Ampliar: Fila de programador"><img src="assets/img/teklado-8.webp" alt="Fila de programador" loading="lazy" decoding="async"></button></figure>
+</div>
+  </div>
+</section>
+
+<section class="section section--alt">
+  <div class="container narrow">
+    <div class="section-head reveal"><span class="eyebrow">Instalación</span><h2>Actívalo en tres pasos</h2></div>
+    <ol class="reveal">
+      <li>Descarga el <code>.apk</code> desde las <a href="https://github.com/ferlagod/Teklado/releases" rel="noopener" target="_blank">versiones publicadas en GitHub</a> e instálalo. Con Obtainium, activa la opción de incluir versiones preliminares.</li>
+      <li>Abre Teklado, pulsa <strong>Abrir ajustes de Android</strong> y actívalo. El aviso de seguridad es el mismo que muestra Android con cualquier teclado de terceros.</li>
+      <li>Vuelve a la app y pulsa <strong>Elegir teclado</strong>.</li>
+    </ol>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container narrow">
+    <div class="cta reveal">
+      <div><h2>Descarga Teklado</h2><p>APK para Android desde las versiones publicadas en GitHub.</p></div>
+      <div class="btn-row" style="margin:0"><a class="btn btn-ghost" href="https://github.com/ferlagod/Teklado/releases" rel="noopener" target="_blank">APK Android</a><a class="btn btn-ghost" href="https://github.com/ferlagod/Teklado" rel="noopener" target="_blank">Código fuente</a></div>
+    </div>
+    <p class="center muted" style="margin-top:1.5rem">Licencia <a href="https://github.com/ferlagod/Teklado/blob/main/LICENSE" rel="noopener" target="_blank">GPL-3.0-or-later</a> · © 2027 ferlagod · <a href="https://ferlagod.github.io/Teklado/">Política de privacidad</a></p>
+  </div>
+</section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-about">
+          <a class="brand" href="./"><img src="assets/img/icon-192.png" alt="" width="38" height="38"><span>ferlagod<b>.eu</b></span></a>
+          <p>Enfermero y desarrollador. Software libre, local y respetuoso con tu privacidad.</p>
+          <p><a href="mailto:proyectos@oniros.eu">proyectos@oniros.eu</a> · <a href="https://liberapay.com/ferlagod./" rel="noopener" target="_blank">Apóyame en Liberapay</a></p>
+          <div class="footer-social">
+            <a href="https://frikiverse.zone/@ferlagod" rel="me noopener" target="_blank" title="Mastodon (Frikiverse)"><img src="assets/img/icon-mastodon.png" alt="Mastodon"></a>
+            <a href="https://bsky.app/profile/ferlagod.bsky.social" rel="noopener" target="_blank" title="Bluesky"><img src="assets/img/icon-bluesky.png" alt="Bluesky"></a>
+            <a href="https://lectura.social/user/ferlagog" rel="noopener" target="_blank" title="Lectura.social (BookWyrm)"><img src="assets/img/icon-lectura.png" alt="Lectura.social"></a>
+            <a href="https://x.com/ferlagod" rel="noopener" target="_blank" title="X"><img src="assets/img/icon-x.png" alt="X"></a>
+            <a href="https://github.com/ferlagod" rel="noopener" target="_blank" title="GitHub"><img src="assets/img/icon-github.png" alt="GitHub"></a>
+          </div>
+        </div>
+        <div>
+          <h2>Proyectos</h2>
+          <ul>
+            <li><a href="bibliohouse">BiblioHouse</a></li>
+            <li><a href="bibliohouse-escritorio">BiblioHouse Escritorio</a></li>
+            <li><a href="bibliohouse-android">BiblioHouse Android</a></li>
+            <li><a href="rocinante">Rocinante</a></li>
+            <li><a href="dosisapp">DosisApp</a></li>
+            <li><a href="musika">Musika</a></li>
+            <li><a href="teklado" aria-current="page">Teklado</a></li>
+            <li><a href="win11-privacidad">Win11-Privacidad</a></li>
+            <li><a href="sobre-mi">Sobre mí</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Mis Apps</h2>
+          <ul>
+            <li><a href="mis-apps">Gama Mis Apps</a></li>
+            <li><a href="mis-curas">Mis Curas</a></li>
+            <li><a href="mis-podcast">Mis Podcast</a></li>
+            <li><a href="mis-notas">Mis Notas</a></li>
+            <li><a href="mis-tareas">Mis Tareas</a></li>
+            <li><a href="mis-libros">Mis Libros</a></li>
+            <li><a href="mis-2fa">Mis 2FA</a></li>
+            <li><a href="mis-marcadores">Mis Marcadores</a></li>
+            <li><a href="mis-turnos">Mis Turnos</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Privacidad</h2>
+          <ul>
+            <li><a href="políticas-privacidad-bibliohouse">BiblioHouse</a></li>
+            <li><a href="politica-privacidad-rocinante">Rocinante</a></li>
+            <li><a href="políticas-privacidad-dosisapp">DosisApp</a></li>
+            <li><a href="politica-privacidad-musika">Musika</a></li>
+            <li><a href="https://ferlagod.github.io/Teklado/" rel="noopener">Teklado</a></li>
+            <li><a href="politica-privacidad-mis-curas">Mis Curas</a></li>
+            <li><a href="politica-privacidad-mis-podcast">Mis Podcast</a></li>
+            <li><a href="politicas-privacidad-mis-notas">Mis Notas</a></li>
+            <li><a href="politica-privacidad-mis-2fa">Mis 2FA</a></li>
+            <li><a href="politicas-privacidad-mis-marcadores">Mis Marcadores</a></li>
+            <li><a href="politicas-de-privacidad-mis-tareas">Mis Tareas</a></li>
+            <li><a href="politica-privacidad-mis-libros">Mis Libros</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© <span data-year>2026</span> <a href="https://ferlagod.eu">ferlagod.eu</a> by <a href="sobre-mi">Fernando Lago</a> is licensed under <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" rel="license noopener" target="_blank">Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International</a></p>
+        <p>Hecha a mano en Andalucía, con ☕ y 🤘 · Sin cookies ni rastreadores · <a href="https://github.com/ferlagod/ferlagod.eu" rel="noopener" target="_blank">Código fuente</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <dialog class="cmdk" aria-label="Buscar en la web">
+    <div class="cmdk-box">
+      <div class="cmdk-input">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input type="search" placeholder="Busca una app, una política, un proyecto…" aria-label="Buscar" autocomplete="off" spellcheck="false">
+        <kbd>Esc</kbd>
+      </div>
+      <ul class="cmdk-list" role="listbox"></ul>
+      <p class="cmdk-foot"><kbd>↑</kbd><kbd>↓</kbd> moverse · <kbd>↵</kbd> abrir · <kbd>Ctrl</kbd>+<kbd>K</kbd> en cualquier página</p>
+    </div>
+  </dialog>
+  <script type="application/json" id="cmdk-data">[{"t": "Inicio", "d": "Centro unificado del ecosistema digital de ferlagod, enfermero y desarrollador: BiblioHouse, Rocinante, DosisApp, la gama Mis Apps, Musika, ", "u": "./", "g": "Web"}, {"t": "DosisApp", "d": "DosisApp, la herramienta para profesionales de enfermería, medicina y estudiantes: calculadoras clínicas, +34 escalas, vademécum de urgencia", "u": "dosisapp", "g": "Web"}, {"t": "Musika", "d": "Musika, reproductor de música local para Android pensado para bibliotecas grandes: varias colas, ecualizador de 10 bandas, letras sincroniza", "u": "musika", "g": "Web"}, {"t": "Rocinante", "d": "Rocinante, cliente nativo y libre para Android de BookWyrm. Estanterías, progreso de lectura, timeline federada vía ActivityPub, escáner ISB", "u": "rocinante", "g": "Web"}, {"t": "Sobre mí", "d": "Andaluz, enfermero y desarrollador. Creador de BiblioHouse, Rocinante y Mis Curas. Software libre, privacidad, Linux, lectura y heavy metal.", "u": "sobre-mi", "g": "Web"}, {"t": "Teklado", "d": "Teklado, teclado libre y privado para Android, sin permiso de Internet. 32 lenguas de la Unión Europea, escritura deslizando y a mano, porta", "u": "teklado", "g": "Web"}, {"t": "Gama Mis Apps", "d": "Mis Apps, una familia de aplicaciones libres que respetan tu privacidad: Mis Curas, Mis Podcast, Mis Notas, Mis Tareas, Mis Libros, Mis 2FA,", "u": "mis-apps", "g": "Mis Apps"}, {"t": "Mis 2FA", "d": "Mis 2FA, códigos de verificación en dos pasos (TOTP, HOTP, Steam) para Android, libres (GPL v3), cifrados y con copia de extremo a extremo e", "u": "mis-2fa", "g": "Mis Apps"}, {"t": "Mis Curas", "d": "Mis Curas, app libre para Android que ayuda a profesionales de enfermería a seleccionar apósitos según directrices GNEAUPP y el catálogo del", "u": "mis-curas", "g": "Mis Apps"}, {"t": "Mis Libros", "d": "Mis Libros, tu historial de lecturas en Android: leídos, leyendo y por leer, con estadísticas, escáner de ISBN y sincronización con tu Nextc", "u": "mis-libros", "g": "Mis Apps"}, {"t": "Mis Marcadores", "d": "Mis Marcadores, gestor de marcadores local-first para Android y extensión para Chromium/Firefox, con carpetas, etiquetas y sincronización co", "u": "mis-marcadores", "g": "Mis Apps"}, {"t": "Mis Notas", "d": "Mis Notas, notas en Markdown para Android, escritorio y navegador, con carpetas y sincronización cifrada de extremo a extremo con tu Nextclo", "u": "mis-notas", "g": "Mis Apps"}, {"t": "Mis Podcast", "d": "Mis Podcast, el gestor y reproductor de podcasts moderno, libre y privado para Android. Podcasting 2.0, sincronización con Nextcloud, Androi", "u": "mis-podcast", "g": "Mis Apps"}, {"t": "Mis Tareas", "d": "Mis Tareas, listas y recados para Android, Windows, macOS y Linux tan sencillos como la lista de la compra, sincronizados con Nextcloud Task", "u": "mis-tareas", "g": "Mis Apps"}, {"t": "Mis Turnos Sociosanitarios", "d": "Mis Turnos Sociosanitarios, aplicación de escritorio para planificar cuadrantes de turnos y contar horas del personal de residencias de mayo", "u": "mis-turnos", "g": "Mis Apps"}, {"t": "BiblioHouse", "d": "BiblioHouse, gestor de biblioteca personal libre (GPL v3) para escritorio y Android. Escáner ISBN, préstamos, sagas, estadísticas y sincroni", "u": "bibliohouse", "g": "BiblioHouse"}, {"t": "BiblioHouse Android", "d": "BiblioHouse Android, app nativa y libre para catalogar tu colección de libros con Kotlin y Material 3. Escáner ISBN, lector, sagas, préstamo", "u": "bibliohouse-android", "g": "BiblioHouse"}, {"t": "BiblioHouse Escritorio", "d": "Descarga BiblioHouse para Windows, macOS y Linux. Gestor de biblioteca personal libre con portadas automáticas, escáner por webcam, préstamo", "u": "bibliohouse-escritorio", "g": "BiblioHouse"}, {"t": "Política de privacidad de BiblioHouse", "d": "Política de privacidad de BiblioHouse: tus datos son tuyos y se quedan en tu dispositivo. Sin registro, sin rastreadores y sin telemetría.", "u": "políticas-privacidad-bibliohouse", "g": "Privacidad"}, {"t": "Política de privacidad de DosisApp", "d": "Política de privacidad de DosisApp: los cálculos, consultas y turnos se procesan de forma local. Los pagos se gestionan a través de Google P", "u": "políticas-privacidad-dosisapp", "g": "Privacidad"}, {"t": "Política de privacidad de Mis 2FA", "d": "Política de privacidad de Mis 2FA: no recoge ningún dato. Tus códigos se guardan cifrados en tu teléfono y, si lo activas, cifrados de extre", "u": "politica-privacidad-mis-2fa", "g": "Privacidad"}, {"t": "Política de privacidad de Mis Curas", "d": "Política de privacidad de Mis Curas: datos en tu dispositivo y sin rastreadores. Detalle de la sincronización cifrada opcional, la cámara, F", "u": "politica-privacidad-mis-curas", "g": "Privacidad"}, {"t": "Política de privacidad de Mis Libros", "d": "Política de privacidad de Mis Libros: sin cuentas, anuncios ni estadísticas de uso. Tus lecturas se quedan en tu móvil y, si lo activas, en ", "u": "politica-privacidad-mis-libros", "g": "Privacidad"}, {"t": "Política de privacidad de Mis Marcadores", "d": "Política de privacidad de Mis Marcadores: sin servidores propios, sin rastreadores ni publicidad. Tus marcadores se guardan en tu dispositiv", "u": "politicas-privacidad-mis-marcadores", "g": "Privacidad"}, {"t": "Política de privacidad de Mis Notas", "d": "Política de privacidad de Mis Notas: no recoge ningún dato. Tus notas se guardan en tu teléfono y, si lo activas, se sincronizan con tu prop", "u": "politicas-privacidad-mis-notas", "g": "Privacidad"}, {"t": "Política de privacidad de Mis Podcast", "d": "Política de privacidad de Mis Podcast: sin analíticas, sin rastreadores y sin cuentas. Tus datos se guardan en tu dispositivo y, si quieres,", "u": "politica-privacidad-mis-podcast", "g": "Privacidad"}, {"t": "Política de privacidad de Mis Tareas", "d": "Política de privacidad de Mis Tareas: no recogemos tus datos. Sin anuncios ni rastreadores. Tus tareas se guardan en tu dispositivo y, si lo", "u": "politicas-de-privacidad-mis-tareas", "g": "Privacidad"}, {"t": "Política de privacidad de Musika", "d": "Política de privacidad de Musika: sin cuentas, sin anuncios y sin rastreadores. Tu música y tu historial se quedan en tu móvil; solo se cons", "u": "politica-privacidad-musika", "g": "Privacidad"}, {"t": "Política de privacidad de Rocinante", "d": "Política de privacidad de Rocinante, cliente de BookWyrm: no recopila datos personales ni contiene rastreadores. Tus datos viajan solo entre", "u": "politica-privacidad-rocinante", "g": "Privacidad"}, {"t": "Win11-Privacidad", "d": "Win11-Privacidad, script libre en PowerShell para quitar telemetría, anuncios, IA y bloatware de Windows 11 de forma segura y reversible, re", "u": "win11-privacidad", "g": "Privacidad"}]</script>
+
+  <button class="icon-btn to-top" type="button" aria-label="Volver arriba">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m18 15-6-6-6 6"/></svg>
+  </button>
+</body>
+</html>

@@ -75,6 +75,7 @@ RELEASE_REPOS = [
     ("Mis Libros", "MisApps-labs/mis_libros", "mis-libros", "orbit-mislibros.webp"),
     ("Mis Curas", "ferlagod/miscuras", "mis-curas", "orbit-miscuras.webp"),
     ("Musika", "ferlagod/Musika", "musika", "orbit-musika.png"),
+    ("Teklado", "ferlagod/Teklado", "teklado", "orbit-teklado.webp"),
     ("Win11-Privacidad", "ferlagod/win11-privacidad", "win11-privacidad", "icon-github.png"),
 ]
 RELEASES_FILE = BUILD / "data" / "releases.json"
